@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="../css/token.css" />
+        <link rel="stylesheet" href="../css/base.css" />
+        <link rel="stylesheet" href="../css/atmos.css" />
+        <link rel="stylesheet" href="../css/molecules.css" />
+        <link rel="stylesheet" href="../css/organisms.css" />
+        <link rel="stylesheet" href="../css/page/movies.css" />
+        <link rel="stylesheet" href="../css/responsive.css" />
+        <title>CinePop</title>
+    </head>
+    <body class="page-movies">
+        <header class="site-header">
+            <div class="container site-header__inner">
+                <a class="logo" href="index.html">
+                    <img
+                        class="logo__mark"
+                        src="../assets/icons/logo-header.svg"
+                        alt=""
+                    />
+                    <span class="logo__word"
+                        >Cine<span class="logo__accent">Pop</span></span
+                    >
+                </a>
+                <nav class="site-nav" aria-label="Main">
+                    <a class="pill pill--active" href="index.html">
+                        <img
+                            class="icon"
+                            src="../assets/icons/icon-nav-film.svg"
+                            alt=""
+                        />Now Showing
+                    </a>
+                    <a class="pill" href="movies.html">Search movies</a>
+                    <!--<a class="pill" href="login.html">Log in</a>-->
+                    <a class="pill" href="user.html">Log in</a>
+                    <a class="btn btn--primary btn--sm" href="register.html"
+                        >Sign up</a
+                    >
+                </nav>
+            </div>
+        </header>
+        <main class="container">
+            <header class="page-head">
+                <div>
+                    <p class="eyebrow">
+                        <img
+                            class="icon icon--sm"
+                            src="../assets/icons/icon-movie-finder.svg"
+                            alt=""
+                        />Movie finder
+                    </p>
+                    <h1 class="page-head__title">Browse all movies</h1>
+                    <p class="page-head__desc">
+                        Search every film in the catalog, combine filters, and
+                        sort the results. Pick a movie to see its showtimes.
+                    </p>
+                </div>
+                <a class="btn btn--outline btn--sm" href="movies.html"
+                    >Clear filters</a
+                >
+            </header>
+
+            <div class="movies-layout">
+                <aside class="filters">
+                    <header class="filters__head">
+                        <span class="icon--tile"
+                            ><img
+                                class="icon"
+                                src="../assets/icons/icon-setting.svg"
+                                alt=""
+                        /></span>
+                        <h2 class="filters__title">Filters</h2>
+                        <button
+                            class="btn btn--secondary btn--sm filters__collapse"
+                            type="button"
+                        >
+                            Collapse filters
+                        </button>
+                    </header>
+                    <p class="filters__note">
+                        All active movies are included. Hidden movies never
+                        appear.
+                    </p>
+                    <form class="filters__form">
+                        <div class="filter-group">
+                            <legend>Search</legend>
+                            <input
+                                class="input"
+                                type="search"
+                                placeholder="Title, cast, or keyword"
+                            />
+                        </div>
+                        <div class="filter-group">
+                            <legend>Genre</legend>
+                            <label><input type="checkbox" /> Sci-Fi</label>
+                            <label><input type="checkbox" /> Action</label>
+                            <label><input type="checkbox" /> Drama</label>
+                            <label><input type="checkbox" /> Comedy</label>
+                        </div>
+                        <div class="filter-group">
+                            <legend>Rating</legend>
+                            <label><input type="checkbox" /> PG-13</label>
+                            <label><input type="checkbox" /> R</label>
+                            <label><input type="checkbox" /> All ages</label>
+                        </div>
+                        <div class="filter-group">
+                            <legend>Price range</legend>
+                            <input
+                                type="range"
+                                min="30000"
+                                max="100000"
+                                step="5000"
+                            />
+                        </div>
+                    </form>
+                </aside>
+
+                <section class="results">
+                    <div class="results__toolbar">
+                        <span class="results__count">24 movies</span>
+                        <label class="results__sort"
+                            >Sort by
+                            <select class="input input--inline">
+                                <option>Now showing</option>
+                                <option>Title A–Z</option>
+                                <option>Price</option>
+                            </select>
+                        </label>
+                    </div>
+                    <div class="movie-grid movie-grid--results">
+                        <!-- repeat movie-card (same as homepage Step 10) for each result -->
+                    </div>
+                    <nav class="pagination" aria-label="Movie results pages">
+                        <a
+                            class="btn btn--outline btn--sm"
+                            href="movies.html"
+                            aria-current="page"
+                            >1</a
+                        >
+                        <a class="btn btn--outline btn--sm" href="movies.html"
+                            >2</a
+                        >
+                        <a class="btn btn--outline btn--sm" href="movies.html"
+                            >3</a
+                        >
+                    </nav>
+                </section>
+            </div>
+        </main>
+        <footer class="site-footer">
+            <div class="container site-footer__inner">
+                <div class="site-footer__brand">
+                    <a class="logo logo--footer" href="index.html">
+                        <img
+                            class="logo__mark"
+                            src="../assets/icons/logo-footer.svg"
+                            alt=""
+                        />
+                        <span class="logo__word"
+                            >Cine<span class="logo__accent">Pop</span></span
+                        >
+                    </a>
+                    <p class="site-footer__tagline">
+                        Pick tonight's movie, choose your seat, and walk in with
+                        a ticket already in your pocket.
+                    </p>
+                </div>
+                <nav class="site-footer__nav" aria-label="Explore">
+                    <p class="overline">Explore</p>
+                    <a href="index.html">Now Showing</a>
+                    <a href="movies.html">Browse all movies</a>
+                    <a href="login.html">Log in</a>
+                    <a href="register.html">Sign up</a>
+                </nav>
+                <nav class="site-footer__nav" aria-label="Box office">
+                    <p class="overline">Box office</p>
+                    <a href="admin/dashboard.html">Admin panel</a>
+                    <a href="admin/showtimes.html">Schedules</a>
+                </nav>
+            </div>
+            <p class="site-footer__copy container">© 2026 CinePop.</p>
+        </footer>
+    </body>
+</html>
