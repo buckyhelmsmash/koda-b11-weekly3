@@ -1,0 +1,98 @@
+.page-detail main {
+    padding-top: var(--sp-11);
+}
+.detail-hero {
+    position: relative;
+    display: flex;
+    gap: var(--sp-10);
+    padding: var(--sp-8);
+    background: var(--c-panel);
+    border: 1px solid var(--line-soft);
+    border-radius: var(--r-xl);
+    box-shadow: var(--sh-soft);
+    overflow: hidden;
+}
+.detail-hero::before {
+    content: "";
+    position: absolute;
+    inset: -20% -10%;
+    background: linear-gradient(157deg, var(--c-panel), var(--c-bg));
+    filter: blur(46px);
+    opacity: 0.35;
+    z-index: -1;
+}
+.detail-hero__poster {
+    width: 28rem;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+    border-radius: var(--r-lg);
+    flex: none;
+}
+.detail-hero__body {
+    display: grid;
+    gap: var(--sp-5);
+    align-content: start;
+    justify-items: start;
+    padding-top: var(--sp-4);
+}
+.detail-hero__back {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.7rem;
+    font: 600 1.34rem/1.5 var(--font-body);
+    color: var(--c-cream);
+    text-decoration: none;
+}
+.detail-hero__genres {
+    display: flex;
+    gap: 0.6rem;
+}
+.detail-hero__title {
+    font: 700 var(--fs-h1)/1.1 var(--font-display);
+    color: var(--c-surface);
+}
+.detail-hero__meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+}
+.detail-hero__desc {
+    max-width: 57rem;
+    font: 400 var(--fs-body)/1.6 var(--font-body);
+    color: var(--c-text-soft);
+}
+.detail-hero__cta {
+    display: flex;
+    gap: var(--sp-3);
+    margin-top: var(--sp-3);
+}
+
+.showtimes {
+    margin-top: var(--sp-11);
+}
+.showtimes__count {
+    font: 500 1.36rem/1.5 var(--font-body);
+    color: var(--c-text-soft);
+}
+.showtimes__panel {
+    display: grid;
+    gap: var(--sp-6);
+    padding: var(--sp-6);
+    background: var(--c-surface);
+    border-radius: var(--r-lg);
+    box-shadow: var(--sh-soft);
+}
+.showtimes__tabs {
+    display: flex;
+    gap: var(--sp-3);
+}
+
+.marquee {
+    margin-top: var(--sp-11);
+}
+.marquee__grid {
+    margin-top: var(--sp-9);
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--sp-6);
+}

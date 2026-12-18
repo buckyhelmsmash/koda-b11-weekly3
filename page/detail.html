@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="../css/token.css" />
+        <link rel="stylesheet" href="../css/base.css" />
+        <link rel="stylesheet" href="../css/atmos.css" />
+        <link rel="stylesheet" href="../css/molecules.css" />
+        <link rel="stylesheet" href="../css/organisms.css" />
+        <link rel="stylesheet" href="../css/page/detail.css" />
+        <link rel="stylesheet" href="../css/responsive.css" />
+        <title>CinePop</title>
+    </head>
+    <body class="page-detail">
+        <header class="site-header">
+            <div class="container site-header__inner">
+                <a class="logo" href="index.html">
+                    <img
+                        class="logo__mark"
+                        src="../assets/icons/logo-header.svg"
+                        alt=""
+                    />
+                    <span class="logo__word"
+                        >Cine<span class="logo__accent">Pop</span></span
+                    >
+                </a>
+                <nav class="site-nav" aria-label="Main">
+                    <a class="pill pill--active" href="index.html">
+                        <img
+                            class="icon"
+                            src="../assets/icons/icon-nav-film.svg"
+                            alt=""
+                        />Now Showing
+                    </a>
+                    <a class="pill" href="movies.html">Search movies</a>
+                    <!--<a class="pill" href="login.html">Log in</a>-->
+                    <a class="pill" href="user.html">Log in</a>
+                    <a class="btn btn--primary btn--sm" href="register.html"
+                        >Sign up</a
+                    >
+                </nav>
+            </div>
+        </header>
+        <main class="container">
+            <section class="detail-hero">
+                <img
+                    class="detail-hero__poster"
+                    src="../assets/images/avengers-doomsday.jpg"
+                    alt="Avengers: Doomsday poster"
+                />
+                <div class="detail-hero__body">
+                    <a class="detail-hero__back" href="index.html">
+                        <img
+                            class="icon"
+                            src="../assets/icons/icon-arrow-left-sm.svg"
+                            alt=""
+                        />Now Showing
+                    </a>
+                    <div class="detail-hero__genres">
+                        <span class="badge badge--genre">Sci-Fi</span>
+                        <span class="badge badge--genre">Action</span>
+                        <span class="badge badge--genre">Adventure</span>
+                    </div>
+                    <h1 class="detail-hero__title">Avengers: Doomsday</h1>
+                    <div class="detail-hero__meta">
+                        <span class="badge badge--tone-beige">Rated PG-13</span>
+                        <span class="badge badge--tone-beige">2h 32m</span>
+                        <span class="badge badge--tone-beige"
+                            >1 upcoming showtime</span
+                        >
+                        <span class="badge badge--tone-beige"
+                            >From Rp 40.000</span
+                        >
+                    </div>
+                    <p class="detail-hero__desc">
+                        Beloved heroes from three distinct universes are set on
+                        a deadly collision course and face an existential threat
+                        unlike anything they've ever encountered.
+                    </p>
+                    <div class="detail-hero__cta">
+                        <a class="btn btn--primary" href="seat-selection.html"
+                            >Pick a showtime
+                            <img
+                                class="icon"
+                                src="../assets/icons/icon-arrow-right.svg"
+                                alt=""
+                        /></a>
+                        <a class="btn btn--outline" href="movies.html"
+                            >All movies</a
+                        >
+                    </div>
+                </div>
+            </section>
+
+            <section class="showtimes">
+                <div class="section-head">
+                    <div>
+                        <h2 class="section-title">Showtimes</h2>
+                        <p class="section-sub">
+                            Pick a date, then choose a showtime.
+                        </p>
+                    </div>
+                    <span class="showtimes__count">1 showtime</span>
+                </div>
+                <div class="showtimes__panel">
+                    <div class="showtimes__tabs" role="tablist">
+                        <button
+                            class="date-tab date-tab--active"
+                            role="tab"
+                            type="button"
+                        >
+                            Tue <strong>22</strong> Dec
+                        </button>
+                    </div>
+                    <button class="showtime-card" type="button">
+                        <span class="showtime-card__time">12:30</span>
+                        <span class="showtime-card__studio"
+                            >Studio 2 · Velvet Room</span
+                        >
+                        <span class="showtime-card__meta"
+                            >Rp 40.000 · 58 seats left</span
+                        >
+                    </button>
+                    <hr class="divider divider--dark" />
+                </div>
+            </section>
+
+            <section class="marquee">
+                <h2 class="section-title">More on the marquee</h2>
+                <p class="section-sub">Other films playing at the palace.</p>
+                <div class="marquee__grid">
+                    <a
+                        class="movie-card movie-card--horizontal"
+                        href="detail.html"
+                    >
+                        <span class="movie-card__poster"
+                            ><img
+                                src="../assets/images/avengers-infinity-war.jpg"
+                                alt=""
+                        /></span>
+                        <span>
+                            <span class="movie-card__title"
+                                >Avengers: Infinity War</span
+                            >
+                            <span class="movie-card__meta"
+                                >2h 29m · PG-13 · From Rp 55.000</span
+                            >
+                        </span>
+                    </a>
+                    <!-- 3 more: the-avengers.jpg / fantastic-4-first-steps.jpg / avengers-endgame.jpg -->
+                </div>
+            </section>
+        </main>
+        <footer class="site-footer">
+            <div class="container site-footer__inner">
+                <div class="site-footer__brand">
+                    <a class="logo logo--footer" href="index.html">
+                        <img
+                            class="logo__mark"
+                            src="../assets/icons/logo-footer.svg"
+                            alt=""
+                        />
+                        <span class="logo__word"
+                            >Cine<span class="logo__accent">Pop</span></span
+                        >
+                    </a>
+                    <p class="site-footer__tagline">
+                        Pick tonight's movie, choose your seat, and walk in with
+                        a ticket already in your pocket.
+                    </p>
+                </div>
+                <nav class="site-footer__nav" aria-label="Explore">
+                    <p class="overline">Explore</p>
+                    <a href="index.html">Now Showing</a>
+                    <a href="movies.html">Browse all movies</a>
+                    <a href="login.html">Log in</a>
+                    <a href="register.html">Sign up</a>
+                </nav>
+                <nav class="site-footer__nav" aria-label="Box office">
+                    <p class="overline">Box office</p>
+                    <a href="admin/dashboard.html">Admin panel</a>
+                    <a href="admin/showtimes.html">Schedules</a>
+                </nav>
+            </div>
+            <p class="site-footer__copy container">© 2026 CinePop.</p>
+        </footer>
+    </body>
+</html>
