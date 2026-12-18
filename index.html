@@ -12,6 +12,10 @@
         <link rel="stylesheet" href="./css/token.css" />
         <link rel="stylesheet" href="./css/base.css" />
         <link rel="stylesheet" href="./css/atmos.css" />
+        <link rel="stylesheet" href="./css/molecules.css" />
+        <link rel="stylesheet" href="./css/organisms.css" />
+        <link rel="stylesheet" href="./css/pages.css" />
+        <link rel="stylesheet" href="./css/responsive.css" />
         <title>CinePop</title>
     </head>
     <body>
@@ -31,7 +35,49 @@
             </div>
         </header>
 
-        <main></main>
+        <main>
+            <div>
+                <article class="movie-card">
+                    <a class="movie-card__poster" href="detail.html">
+                        <img
+                            src="assets/images/avengers-doomsday.jpg"
+                            alt="Avengers: Doomsday poster"
+                        />
+                        <span class="badge badge--rating">PG-13</span>
+                    </a>
+                    <div class="movie-card__badges">
+                        <span class="badge badge--tone-green">Now Showing</span>
+                        <span class="badge badge--genre">Sci-Fi</span>
+                    </div>
+                    <h3 class="movie-card__title">
+                        <a href="detail.html">Avengers: Doomsday</a>
+                    </h3>
+                    <p class="movie-card__meta">
+                        <img
+                            class="icon icon--sm"
+                            src="assets/icons/icon-clock.svg"
+                            alt=""
+                        />
+                        2h 32m
+                    </p>
+                    <p class="movie-card__desc">
+                        Beloved heroes from three distinct universes are set on
+                        a deadly collision course and face an existential threat
+                        unlike anything they've ever encountered.
+                    </p>
+                    <div class="movie-card__footer">
+                        <p class="movie-card__price">
+                            <span>From</span> Rp 40.000
+                        </p>
+                        <a
+                            class="btn btn--primary btn--sm"
+                            href="seat-selection.html"
+                            >Book</a
+                        >
+                    </div>
+                </article>
+            </div>
+        </main>
         <footer class="site-footer"></footer>
     </body>
 </html>
