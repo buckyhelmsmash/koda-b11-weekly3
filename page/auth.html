@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="../css/token.css" />
+        <link rel="stylesheet" href="../css/base.css" />
+        <link rel="stylesheet" href="../css/atmos.css" />
+        <link rel="stylesheet" href="../css/molecules.css" />
+        <link rel="stylesheet" href="../css/organisms.css" />
+        <link rel="stylesheet" href="../css/page/auth.css" />
+        <link rel="stylesheet" href="../css/responsive.css" />
+        <title>CinePop</title>
+    </head>
+    <body class="page-auth">
+        <header class="site-header">
+            <div class="container site-header__inner">
+                <a class="logo" href="index.html">
+                    <img
+                        class="logo__mark"
+                        src="../assets/icons/logo-header.svg"
+                        alt=""
+                    />
+                    <span class="logo__word"
+                        >Cine<span class="logo__accent">Pop</span></span
+                    >
+                </a>
+                <nav class="site-nav" aria-label="Main">
+                    <a class="pill pill--active" href="index.html">
+                        <img
+                            class="icon"
+                            src="../assets/icons/icon-nav-film.svg"
+                            alt=""
+                        />Now Showing
+                    </a>
+                    <a class="pill" href="movies.html">Search movies</a>
+                    <!--<a class="pill" href="login.html">Log in</a>-->
+                    <a class="pill" href="user.html">Log in</a>
+                    <a class="btn btn--primary btn--sm" href="register.html"
+                        >Sign up</a
+                    >
+                </nav>
+            </div>
+        </header>
+        <main class="container">
+            <div class="auth-card">
+                <aside class="auth-card__aside">
+                    <p class="eyebrow">
+                        <img
+                            class="icon icon--sm"
+                            src="../assets/icons/icon-ticket.svg"
+                            alt=""
+                        />Welcome back
+                    </p>
+                    <h1 class="auth-card__title">Your seat is still warm.</h1>
+                    <p class="auth-card__desc">
+                        Log in to grab tickets, pick your favorite spot, and
+                        keep every show in one place.
+                    </p>
+
+                    <div class="ticket-mockup">
+                        <p class="ticket-mockup__brand">CinePop</p>
+                        <p class="ticket-mockup__title">Admit one</p>
+                        <p class="ticket-mockup__note">
+                            <img
+                                class="icon icon--sm"
+                                src="../assets/icons/icon-ticket.svg"
+                                alt=""
+                            />Your next show is waiting
+                        </p>
+                        <div class="ticket-mockup__stub">
+                            <span class="ticket-mockup__label">Seat</span>
+                            <span class="ticket-mockup__seat">A1</span>
+                        </div>
+                    </div>
+
+                    <ul class="auth-card__features">
+                        <li class="feature-item">
+                            <span class="icon--tile"
+                                ><img
+                                    class="icon"
+                                    src="../assets/icons/icon-pick-seats.svg"
+                                    alt="" /></span
+                            ><span class="feature-item__text"
+                                >Pick seats from a live seat map</span
+                            >
+                        </li>
+                        <li class="feature-item">
+                            <span class="icon--tile"
+                                ><img
+                                    class="icon"
+                                    src="../assets/icons/icon-tag.svg"
+                                    alt="" /></span
+                            ><span class="feature-item__text"
+                                >Apply promo codes at checkout</span
+                            >
+                        </li>
+                        <li class="feature-item">
+                            <span class="icon--tile"
+                                ><img
+                                    class="icon"
+                                    src="../assets/icons/icon-show-ticket.svg"
+                                    alt="" /></span
+                            ><span class="feature-item__text"
+                                >Keep digital tickets handy</span
+                            >
+                        </li>
+                    </ul>
+                </aside>
+
+                <section class="auth-card__form">
+                    <p class="overline overline--dark">Member access</p>
+                    <h2 class="auth-card__heading">Log in</h2>
+                    <p class="auth-card__hint">
+                        Good to see you again. Enter your details to continue.
+                    </p>
+
+                    <form class="auth-form">
+                        <div class="field">
+                            <label class="field__label" for="email"
+                                >Email address</label
+                            >
+                            <input
+                                class="input"
+                                id="email"
+                                type="email"
+                                autocomplete="email"
+                            />
+                        </div>
+                        <div class="field field--password">
+                            <label class="field__label" for="password"
+                                >Password</label
+                            >
+                            <input
+                                class="input"
+                                id="password"
+                                type="password"
+                                autocomplete="current-password"
+                            />
+                            <button
+                                class="icon-btn"
+                                type="button"
+                                aria-label="Show password"
+                            >
+                                <img
+                                    class="icon"
+                                    src="../assets/icons/icon-eye.svg"
+                                    alt=""
+                                />
+                            </button>
+                        </div>
+                        <button
+                            class="btn btn--primary auth-form__submit"
+                            type="submit"
+                        >
+                            Log in
+                        </button>
+                    </form>
+
+                    <p class="auth-card__switch">
+                        New to CinePop?
+                        <a href="register.html">Create a free account</a>
+                    </p>
+                </section>
+            </div>
+        </main>
+
+        <footer class="site-footer">
+            <div class="container site-footer__inner">
+                <div class="site-footer__brand">
+                    <a class="logo logo--footer" href="index.html">
+                        <img
+                            class="logo__mark"
+                            src="../assets/icons/logo-footer.svg"
+                            alt=""
+                        />
+                        <span class="logo__word"
+                            >Cine<span class="logo__accent">Pop</span></span
+                        >
+                    </a>
+                    <p class="site-footer__tagline">
+                        Pick tonight's movie, choose your seat, and walk in with
+                        a ticket already in your pocket.
+                    </p>
+                </div>
+                <nav class="site-footer__nav" aria-label="Explore">
+                    <p class="overline">Explore</p>
+                    <a href="index.html">Now Showing</a>
+                    <a href="movies.html">Browse all movies</a>
+                    <a href="login.html">Log in</a>
+                    <a href="register.html">Sign up</a>
+                </nav>
+                <nav class="site-footer__nav" aria-label="Box office">
+                    <p class="overline">Box office</p>
+                    <a href="admin/dashboard.html">Admin panel</a>
+                    <a href="admin/showtimes.html">Schedules</a>
+                </nav>
+            </div>
+            <p class="site-footer__copy container">© 2026 CinePop.</p>
+        </footer>
+    </body>
+</html>
