@@ -1,0 +1,43 @@
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6em;
+    min-height: 3.1em; /* em → padding scales with font-size */
+    padding-inline: 1.9em;
+    font: 600 1.63rem/1 var(--font-body);
+    border-radius: var(--r-pill);
+    border: 1px solid transparent;
+    box-shadow: var(--sh-btn);
+    text-decoration: none;
+    cursor: pointer;
+}
+.btn--primary {
+    background: var(--c-primary);
+    color: var(--c-on-primary);
+}
+.btn--secondary {
+    background: var(--c-beige);
+    color: var(--c-text);
+}
+.btn--outline {
+    background: var(--bg-ghost);
+    color: var(--c-surface);
+    border-color: var(--line-strong);
+}
+.btn--sm {
+    min-height: 2.3em;
+    font-size: 1.31rem;
+} /* the 30.4px pills */
+.btn[disabled],
+.btn[aria-disabled="true"] {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+.btn:hover {
+    filter: brightness(1.06);
+}
+.btn:focus-visible {
+    outline: 0.2rem solid var(--c-cream);
+    outline-offset: 0.2rem;
+}

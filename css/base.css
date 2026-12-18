@@ -7,13 +7,13 @@
     margin: 0;
 }
 
-html {
+/*html {
     font-size: 62.5%;
-}
+}*/
 @media (min-width: 62em) {
-    html {
+    /*html {
         font-size: clamp(9px, 0.7925vw, 11px);
-    }
+    }*/
 }
 
 body {
