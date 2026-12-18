@@ -9,12 +9,12 @@
 
 /*html {
     font-size: 62.5%;
-}*/
-@media (min-width: 62em) {
-    /*html {
-        font-size: clamp(9px, 0.7925vw, 11px);
-    }*/
 }
+@media (min-width: 62em) {
+    html {
+        font-size: clamp(9px, 0.7925vw, 11px);
+    }
+}*/
 
 body {
     min-height: 100vh;
