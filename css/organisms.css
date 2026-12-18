@@ -1,0 +1,50 @@
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(44, 54, 57, 0.97);
+    border-bottom: 1px solid var(--line-soft);
+}
+.site-header__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 7.2rem;
+}
+.site-nav {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+.account-menu {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.5rem 1.1rem 0.5rem 0.6rem;
+    background: var(--bg-chip);
+    border: 1px solid var(--line-soft);
+    border-radius: var(--r-pill);
+    cursor: pointer;
+}
+.account-menu__avatar {
+    display: grid;
+    place-items: center;
+    width: 3.4rem;
+    height: 3.4rem;
+    background: var(--c-primary);
+    border-radius: 50%;
+    font: 700 1.31rem/1 var(--font-body);
+    color: var(--c-on-primary);
+}
+.account-menu__name {
+    font: 600 1.34rem/1.2 var(--font-body);
+    color: var(--c-surface);
+}
+.account-menu__role {
+    display: block;
+    font: 600 1.02rem/1 var(--font-body);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--c-cream);
+}
