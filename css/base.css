@@ -8,14 +8,15 @@
 }
 
 /*html {
-    font-size: 62.5%;
-}
+  font-size: 62.5%;
+} /* 1rem = 10px */
+
 @media (min-width: 62em) {
+    /* fluid zoom 992–1440px */
     html {
         font-size: clamp(9px, 0.7925vw, 11px);
     }
-}*/
-
+}
 body {
     min-height: 100vh;
     background: var(--c-bg);
@@ -45,4 +46,9 @@ h4 {
 .container {
     width: min(var(--w-content), 100% - 2 * var(--gutter));
     margin-inline: auto;
+}
+
+:focus-visible {
+    outline: 0.2rem solid var(--c-cream);
+    outline-offset: 0.2rem;
 }

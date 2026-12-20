@@ -21,11 +21,12 @@
 }
 
 .page-home main {
-    padding-block-start: var(--sp-11);
+    padding-top: var(--sp-11);
 }
 
+/* hero */
 .hero {
-    padding-block: var(--sp-11 0);
+    padding-block: var(--sp-11) 0;
     overflow: hidden;
 }
 .hero__inner {
@@ -34,7 +35,7 @@
     align-items: center;
 }
 .hero__copy {
-    flex: 1 1 55%;
+    flex: 1 1 46%;
     display: grid;
     gap: var(--sp-6);
     justify-items: start;
@@ -67,19 +68,20 @@
 
 .hero__collage {
     position: relative;
-    flex: 1 1 45%;
-    min-height: 48rem;
+    flex: 1 1 54%;
+    min-height: 60rem;
 }
 .hero__card {
     position: absolute;
-    box-shadow: var(--sh-card);
+    display: flex;
+    flex-direction: column;
+    width: clamp(18rem, 21.4vw, 27.1rem);
 }
 .hero__card--1 {
     left: 0;
     top: 4%;
-    width: clamp(18rem, 21.4vw, 27.1rem);
     z-index: 2;
-    transform: rotate(-6deg);
+    transform: rotate(-5deg);
 }
 .hero__card--2 {
     left: 24%;
@@ -90,24 +92,51 @@
 .hero__card--3 {
     right: 0;
     top: 6%;
-    width: clamp(18rem, 21.4vw, 27.1rem);
     z-index: 1;
-    transform: rotate(6deg);
+    transform: rotate(5deg);
 }
 .hero__card .movie-card__poster {
     aspect-ratio: 2 / 3;
+}
+.hero__card .movie-card__poster .badge--genre {
+    top: 1rem;
+    left: 1rem;
+    right: auto;
+    background: var(--c-surface);
+    border: 0;
+    color: var(--c-bg);
+}
+.hero__card .movie-card__info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    padding: 1rem 1.2rem 1.2rem;
+    border-top: 1px solid var(--line-soft);
+    background: var(--c-panel);
+}
+.hero__card .movie-card__title {
+    font: 700 var(--fs-sm)/1.15 var(--font-display);
+    color: var(--c-surface);
+}
+.hero__card .movie-card__meta {
+    font-size: var(--fs-caption);
+    color: var(--c-text-soft);
+}
+.hero__card .movie-card__meta .icon--sm {
+    width: 1.1rem;
+    height: 1.1rem;
 }
 .hero__deco {
     position: absolute;
 }
 .hero__deco--1 {
-    left: -10%;
-    top: -0.5rem;
+    left: 14%;
+    top: 0;
     width: 4.2rem;
 }
 .hero__deco--2 {
     right: 4%;
-    bottom: 20%;
+    bottom: 8%;
     width: 3rem;
 }
 .hero__deco--3 {
