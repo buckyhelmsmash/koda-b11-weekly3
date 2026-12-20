@@ -79,21 +79,21 @@
 }
 .hero__card--1 {
     left: 0;
-    top: 4%;
+    top: 15%;
     z-index: 2;
     transform: rotate(-5deg);
 }
 .hero__card--2 {
     left: 24%;
     top: 0;
-    width: clamp(15rem, 18.2vw, 23rem);
+    /*width: clamp(15rem, 18.2vw, 23rem);*/
     z-index: 3;
 }
 .hero__card--3 {
     right: 0;
-    top: 6%;
+    top: 15%;
     z-index: 1;
-    transform: rotate(5deg);
+    transform: rotate(15deg);
 }
 .hero__card .movie-card__poster {
     aspect-ratio: 2 / 3;

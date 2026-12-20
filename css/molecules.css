@@ -80,6 +80,9 @@
     border-top: 1px dashed var(--line-dark-strong);
 }
 .movie-card__price {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
     font: 700 1.73rem/1.2 var(--font-display);
     color: var(--c-text);
 }
