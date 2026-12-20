@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="../css/token.css" />
+        <link rel="stylesheet" href="../css/base.css" />
+        <link rel="stylesheet" href="../css/atmos.css" />
+        <link rel="stylesheet" href="../css/molecules.css" />
+        <link rel="stylesheet" href="../css/organisms.css" />
+        <link rel="stylesheet" href="../css/page/seat-selection.css" />
+        <link rel="stylesheet" href="../css/responsive.css" />
+        <title>CinePop</title>
+    </head>
+    <body class="page-seat">
+        <header class="site-header">
+            <div class="container site-header__inner">
+                <a class="logo" href="index.html">
+                    <img
+                        class="logo__mark"
+                        src="../assets/icons/logo-header.svg"
+                        alt=""
+                    />
+                    <span class="logo__word"
+                        >Cine<span class="logo__accent">Pop</span></span
+                    >
+                </a>
+                <nav class="site-nav" aria-label="Main">
+                    <a class="pill pill--active" href="index.html">
+                        <img
+                            class="icon"
+                            src="../assets/icons/icon-nav-film.svg"
+                            alt=""
+                        />Now Showing
+                    </a>
+                    <a class="pill" href="movies.html">Search movies</a>
+                    <!--<a class="pill" href="login.html">Log in</a>-->
+                    <a class="pill" href="user.html">Log in</a>
+                    <a class="btn btn--primary btn--sm" href="register.html"
+                        >Sign up</a
+                    >
+                </nav>
+            </div>
+        </header>
+        <main class="container">
+            <div class="seat-layout">
+                <div class="seat-main">
+                    <section class="movie-info">
+                        <img
+                            class="movie-info__poster"
+                            src="../assets/images/avengers-doomsday.jpg"
+                            alt="Avengers: Doomsday poster"
+                        />
+                        <div class="movie-info__body">
+                            <div class="movie-card__badges">
+                                <span class="badge badge--tone-beige"
+                                    >Now Showing</span
+                                >
+                                <span class="badge badge--tone-gray"
+                                    >Sci-Fi</span
+                                >
+                            </div>
+                            <h1 class="movie-info__title">
+                                Avengers: Doomsday
+                            </h1>
+                            <div class="movie-info__meta">
+                                <span class="movie-card__meta"
+                                    ><img
+                                        class="icon icon--sm"
+                                        src="../assets/icons/icon-nav-film.svg"
+                                        alt=""
+                                    />Studio 2 · Velvet Room</span
+                                >
+                                <span class="movie-card__meta"
+                                    ><img
+                                        class="icon icon--sm"
+                                        src="../assets/icons/icon-clock.svg"
+                                        alt=""
+                                    />2h 32m</span
+                                >
+                                <span class="movie-card__meta"
+                                    ><img
+                                        class="icon icon--sm"
+                                        src="../assets/icons/icon-tag.svg"
+                                        alt=""
+                                    />Rp 40.000 / seat</span
+                                >
+                            </div>
+                        </div>
+                        <a
+                            class="btn btn--outline btn--sm movie-info__change"
+                            href="detail.html"
+                            >Change showtime</a
+                        >
+                    </section>
+
+                    <section class="seat-panel">
+                        <div class="seat-legend">
+                            <span class="seat-legend__item"
+                                ><span class="seat"></span>Available</span
+                            >
+                            <span class="seat-legend__item"
+                                ><span class="seat seat--selected"></span
+                                >Selected</span
+                            >
+                            <span class="seat-legend__item"
+                                ><span class="seat seat--taken"></span
+                                >Taken</span
+                            >
+                            <span class="seat-legend__item"
+                                ><img
+                                    class="icon icon--sm"
+                                    src="../assets/icons/icon-admin-categories.svg"
+                                    alt=""
+                                />Max 8 seats</span
+                            >
+                        </div>
+                        <div
+                            class="seat-panel__screen"
+                            aria-hidden="true"
+                        ></div>
+                        <div class="seat-panel__scroll">
+                            <div
+                                class="seat-map"
+                                role="group"
+                                aria-label="Studio 2 seat map"
+                            >
+                                <!-- generate rows A..F, 8 seats each; mark taken/selected with modifiers -->
+                                <button
+                                    class="seat"
+                                    type="button"
+                                    aria-label="Seat A1"
+                                >
+                                    A1
+                                </button>
+                                <button
+                                    class="seat seat--taken"
+                                    type="button"
+                                    aria-label="Seat A2 taken"
+                                    disabled
+                                ></button>
+                                <button
+                                    class="seat seat--selected"
+                                    type="button"
+                                    aria-label="Seat A3 selected"
+                                ></button>
+                                <!-- ... -->
+                            </div>
+                        </div>
+                        <p class="seat-panel__hint">
+                            Tap a seat to pick it. Swipe or use arrow keys to
+                            move around the map.
+                        </p>
+                    </section>
+                </div>
+
+                <aside class="order-summary" aria-label="Order summary">
+                    <h2 class="order-summary__title">Order summary</h2>
+                    <p class="order-summary__status">
+                        2 of 8 seats selected. Prices are per seat.
+                    </p>
+                    <div class="summary-row">
+                        <span>Seats (2 × Rp 40.000)</span>
+                        <span class="summary-row__value">Rp 80.000</span>
+                    </div>
+                    <div class="summary-row summary-row--discount">
+                        <span>Promo discount</span>
+                        <span class="summary-row__value">- Rp 15.000</span>
+                    </div>
+                    <hr class="divider divider--dark" />
+                    <div class="summary-row summary-row--total">
+                        <span>Total</span>
+                        <span class="summary-row__value">Rp 65.000</span>
+                    </div>
+                    <a
+                        class="btn btn--primary order-summary__cta"
+                        href="payment.html"
+                        >Continue to payment</a
+                    >
+                    <p class="order-summary__note">
+                        <img
+                            class="icon icon--sm"
+                            src="../assets/icons/icon-lock.svg"
+                            alt=""
+                        />Payment comes next: choose a payment method on the
+                        payment page.
+                    </p>
+                </aside>
+            </div>
+        </main>
+
+        <footer class="site-footer">
+            <div class="container site-footer__inner">
+                <div class="site-footer__brand">
+                    <a class="logo logo--footer" href="index.html">
+                        <img
+                            class="logo__mark"
+                            src="../assets/icons/logo-footer.svg"
+                            alt=""
+                        />
+                        <span class="logo__word"
+                            >Cine<span class="logo__accent">Pop</span></span
+                        >
+                    </a>
+                    <p class="site-footer__tagline">
+                        Pick tonight's movie, choose your seat, and walk in with
+                        a ticket already in your pocket.
+                    </p>
+                </div>
+                <nav class="site-footer__nav" aria-label="Explore">
+                    <p class="overline">Explore</p>
+                    <a href="index.html">Now Showing</a>
+                    <a href="movies.html">Browse all movies</a>
+                    <a href="login.html">Log in</a>
+                    <a href="register.html">Sign up</a>
+                </nav>
+                <nav class="site-footer__nav" aria-label="Box office">
+                    <p class="overline">Box office</p>
+                    <a href="admin/dashboard.html">Admin panel</a>
+                    <a href="admin/showtimes.html">Schedules</a>
+                </nav>
+            </div>
+            <p class="site-footer__copy container">© 2026 CinePop.</p>
+        </footer>
+    </body>
+</html>
