@@ -13,6 +13,9 @@
     text-decoration: none;
     cursor: pointer;
 }
+.btn-round {
+    border-radius: var(--r-xl);
+}
 .btn--primary {
     background: var(--c-primary);
     color: var(--c-on-primary);
@@ -190,7 +193,7 @@
     height: 4.2rem;
     padding: 0.9rem;
     background: var(--c-primary);
-    border-radius: 2rem;
+    border-radius: var(--r-lg);
     display: inline-flex;
     align-items: center;
     justify-content: center;

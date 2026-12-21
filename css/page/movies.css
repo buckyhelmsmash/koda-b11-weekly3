@@ -3,7 +3,7 @@
 }
 .page-head {
     display: flex;
-    align-items: start;
+    align-items: end;
     justify-content: space-between;
     gap: var(--sp-8);
     margin-bottom: var(--sp-8);
