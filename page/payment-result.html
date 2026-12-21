@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="../css/token.css" />
+        <link rel="stylesheet" href="../css/base.css" />
+        <link rel="stylesheet" href="../css/atmos.css" />
+        <link rel="stylesheet" href="../css/molecules.css" />
+        <link rel="stylesheet" href="../css/organisms.css" />
+        <link rel="stylesheet" href="../css/page/payment-result.css" />
+        <link rel="stylesheet" href="../css/responsive.css" />
+        <title>Payment Confirmed — CinePop</title>
+    </head>
+    <body class="page-result">
+        <header class="site-header">
+            <div class="container site-header__inner">
+                <a class="logo" href="../index.html">
+                    <img
+                        class="logo__mark"
+                        src="../assets/icons/logo-header.svg"
+                        alt=""
+                    />
+                    <span class="logo__word"
+                        >Cine<span class="logo__accent">Pop</span></span
+                    >
+                </a>
+                <nav class="site-nav" aria-label="Main">
+                    <a class="pill" href="../index.html">
+                        <img
+                            class="icon"
+                            src="../assets/icons/icon-nav-film.svg"
+                            alt=""
+                        />Now Showing
+                    </a>
+                    <a class="pill" href="movies.html">Search movies</a>
+                    <a class="pill" href="user.html">Log in</a>
+                    <a class="btn btn--primary btn--sm" href="register.html"
+                        >Sign up</a
+                    >
+                </nav>
+            </div>
+        </header>
+
+        <main class="container">
+            <section class="result-hero" aria-label="Payment status">
+                <span class="result-hero__icon">
+                    <img
+                        class="icon"
+                        src="../assets/icons/icon-check.svg"
+                        alt=""
+                    />
+                </span>
+                <h1 class="result-hero__title">Payment confirmed!</h1>
+                <p class="result-hero__desc">
+                    Booking <strong>CP-DNKMN9</strong> is confirmed with Card. 2
+                    seats at 12:30.
+                </p>
+            </section>
+
+            <article class="ticket-voucher" aria-label="Your ticket">
+                <header class="ticket-voucher__head">
+                    <div>
+                        <h2 class="ticket-voucher__title">
+                            Avengers: Doomsday
+                        </h2>
+                        <p class="ticket-voucher__meta">Tue, 22 Dec · 12:30</p>
+                    </div>
+                    <span class="ticket-voucher__status">
+                        <img
+                            class="icon icon--sm"
+                            src="../assets/icons/icon-check.svg"
+                            alt=""
+                        />
+                        Confirmed
+                    </span>
+                </header>
+
+                <hr class="ticket-voucher__tear" />
+
+                <dl class="ticket-voucher__body">
+                    <div class="ticket-voucher__field">
+                        <dt class="ticket-voucher__label">
+                            <img
+                                class="icon icon--sm"
+                                src="../assets/icons/icon-ticket.svg"
+                                alt=""
+                            />
+                            Booking code
+                        </dt>
+                        <dd
+                            class="ticket-voucher__value ticket-voucher__value--code"
+                        >
+                            CP-DNKMN9
+                        </dd>
+                    </div>
+                    <div class="ticket-voucher__field">
+                        <dt class="ticket-voucher__label">
+                            <img
+                                class="icon icon--sm"
+                                src="../assets/icons/icon-setting.svg"
+                                alt=""
+                            />
+                            Seats
+                        </dt>
+                        <dd class="ticket-voucher__seats">
+                            <span class="seat-badge">D4</span>
+                            <span class="seat-badge">D5</span>
+                        </dd>
+                    </div>
+
+                    <div class="ticket-voucher__field">
+                        <dt class="ticket-voucher__label">
+                            <img
+                                class="icon icon--sm"
+                                src="../assets/icons/icon-stat-showtimes.svg"
+                                alt=""
+                            />
+                            Date
+                        </dt>
+                        <dd class="ticket-voucher__value">
+                            Tuesday, 22 December 2026
+                        </dd>
+                    </div>
+                    <div class="ticket-voucher__field">
+                        <dt class="ticket-voucher__label">
+                            <img
+                                class="icon icon--sm"
+                                src="../assets/icons/icon-clock.svg"
+                                alt=""
+                            />
+                            Showtime
+                        </dt>
+                        <dd class="ticket-voucher__value">12:30</dd>
+                    </div>
+
+                    <div class="ticket-voucher__field">
+                        <dt class="ticket-voucher__label">
+                            <img
+                                class="icon icon--sm"
+                                src="../assets/icons/icon-nav-film.svg"
+                                alt=""
+                            />
+                            Studio
+                        </dt>
+                        <dd class="ticket-voucher__value">
+                            Studio 2 - Velvet Room
+                        </dd>
+                    </div>
+                    <div class="ticket-voucher__field">
+                        <dt class="ticket-voucher__label">
+                            <img
+                                class="icon icon--sm"
+                                src="../assets/icons/icon-stat-revenue.svg"
+                                alt=""
+                            />
+                            Total paid
+                        </dt>
+                        <dd class="ticket-voucher__value">Rp 72.000</dd>
+                    </div>
+
+                    <div class="ticket-voucher__field">
+                        <dt class="ticket-voucher__label">
+                            <img
+                                class="icon icon--sm"
+                                src="../assets/icons/icon-cc.svg"
+                                alt=""
+                            />
+                            Payment method
+                        </dt>
+                        <dd class="ticket-voucher__value">Card</dd>
+                    </div>
+                </dl>
+
+                <div class="ticket-voucher__breakdown">
+                    <p class="ticket-voucher__breakdown-text">
+                        2 seats × Rp 40.000 ·
+                        <strong>POPCORN10 - Rp 8.000</strong>
+                    </p>
+                    <span class="ticket-voucher__breakdown-total">
+                        Rp 72.000
+                    </span>
+                </div>
+
+                <div class="ticket-voucher__barcode" aria-hidden="true"></div>
+                <p class="ticket-voucher__note">
+                    Show this code at the door and arrive 10 minutes before
+                    showtime.
+                </p>
+            </article>
+
+            <div class="result-actions">
+                <a class="btn btn--primary" href="tickets.html">
+                    <img
+                        class="icon icon--sm"
+                        src="../assets/icons/icon-show-ticket.svg"
+                        alt=""
+                    />
+                    My Tickets
+                </a>
+                <button class="btn btn--secondary" type="button">
+                    <img
+                        class="icon icon--sm"
+                        src="../assets/icons/icon-setting.svg"
+                        alt=""
+                    />
+                    Print ticket
+                </button>
+                <a class="btn btn--outline" href="movies.html">
+                    <img
+                        class="icon icon--sm"
+                        src="../assets/icons/icon-long-arrow-right.svg"
+                        alt=""
+                    />
+                    Back to movies
+                </a>
+            </div>
+        </main>
+
+        <footer class="site-footer">
+            <div class="container site-footer__inner">
+                <div class="site-footer__brand">
+                    <a class="logo logo--footer" href="../index.html">
+                        <img
+                            class="logo__mark"
+                            src="../assets/icons/logo-footer.svg"
+                            alt=""
+                        />
+                        <span class="logo__word"
+                            >Cine<span class="logo__accent">Pop</span></span
+                        >
+                    </a>
+                    <p class="site-footer__tagline">
+                        Pick tonight's movie, choose your seat, and walk in with
+                        a ticket already in your pocket.
+                    </p>
+                </div>
+                <nav class="site-footer__nav" aria-label="Explore">
+                    <p class="overline">Explore</p>
+                    <a href="../index.html">Now Showing</a>
+                    <a href="movies.html">Browse all movies</a>
+                    <a href="login.html">Log in</a>
+                    <a href="register.html">Sign up</a>
+                </nav>
+                <nav class="site-footer__nav" aria-label="Box office">
+                    <p class="overline">Box office</p>
+                    <a href="../admin/dashboard.html">Admin panel</a>
+                    <a href="../admin/showtimes.html">Schedules</a>
+                </nav>
+            </div>
+            <p class="site-footer__copy container">© 2026 CinePop.</p>
+        </footer>
+    </body>
+</html>

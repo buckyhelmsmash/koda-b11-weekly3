@@ -1,0 +1,206 @@
+.page-result main {
+    padding-top: var(--sp-11);
+    padding-bottom: var(--sp-11);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* === confirmation hero === */
+.result-hero {
+    display: grid;
+    justify-items: center;
+    gap: 1.6rem;
+    width: min(100%, 48rem);
+    text-align: center;
+}
+.result-hero__icon {
+    display: grid;
+    place-items: center;
+    width: 7.4rem;
+    height: 7.4rem;
+    border-radius: 50%;
+    background: var(--c-primary);
+    box-shadow: 0 2px 6px rgba(32, 40, 42, 0.18);
+}
+.result-hero__icon .icon {
+    width: 3.4rem;
+    height: 3.4rem;
+}
+.result-hero__title {
+    font: 700 3.52rem/1.15 var(--font-display);
+    letter-spacing: 0.005em;
+    color: var(--c-surface);
+}
+.result-hero__desc {
+    max-width: 47rem;
+    font: 400 1.6rem/1.55 var(--font-body);
+    color: var(--c-text-soft);
+}
+
+/* === ticket card (reusable on the ticket detail page) === */
+.ticket-voucher {
+    width: min(100%, 58rem);
+    background: var(--c-surface);
+    border-radius: 2.2rem;
+    box-shadow: 0 12px 28px rgba(32, 40, 42, 0.26);
+    overflow: hidden;
+}
+
+.ticket-voucher__head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--sp-4);
+    padding: 1.8rem 2.2rem;
+    background: var(--c-panel);
+    border-bottom: 1px solid var(--line-soft);
+}
+.ticket-voucher__title {
+    font: 700 2.16rem/1.15 var(--font-display);
+    letter-spacing: 0.005em;
+    color: var(--c-surface);
+}
+.ticket-voucher__meta {
+    margin-top: 0.4rem;
+    font: 500 1.18rem/1.55 var(--font-body);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--c-text-soft);
+}
+.ticket-voucher__status {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.3rem 1rem;
+    background: var(--c-success-bg);
+    border-radius: 999px;
+    font: 700 1.15rem/1.2 var(--font-body);
+    letter-spacing: 0.03em;
+    color: var(--c-success);
+}
+
+.ticket-voucher__tear {
+    height: 0.2rem;
+    border: none;
+    border-top: 2px dashed rgba(46, 54, 57, 0.35);
+    margin: 0 1.8rem;
+}
+
+.ticket-voucher__body {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.8rem 2rem;
+    padding: 2.2rem;
+}
+.ticket-voucher__field {
+    display: grid;
+    gap: 0.3rem;
+    align-content: start;
+}
+.ticket-voucher__label {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font: 600 1.07rem/1.55 var(--font-body);
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--c-text-body);
+}
+.ticket-voucher__value {
+    font: 600 1.57rem/1.55 var(--font-body);
+    color: var(--c-text);
+}
+.ticket-voucher__value--code {
+    font: 700 2.24rem/1.55 var(--font-mono);
+    letter-spacing: 0.04em;
+}
+.ticket-voucher__seats {
+    display: flex;
+    gap: 0.6rem;
+}
+.seat-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.4rem 1rem;
+    border-radius: 999px;
+    background: var(--c-bg);
+    color: var(--c-surface);
+    font: 600 1.18rem/1 var(--font-body);
+    letter-spacing: 0.03em;
+}
+
+.ticket-voucher__breakdown {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: var(--sp-4);
+    padding: 1.4rem 2.2rem;
+    border-top: 1px dashed rgba(44, 54, 57, 0.28);
+}
+.ticket-voucher__breakdown-text {
+    font: 500 1.38rem/1.55 var(--font-body);
+    color: var(--c-text);
+}
+.ticket-voucher__breakdown-text strong {
+    color: var(--c-success);
+}
+.ticket-voucher__breakdown-total {
+    font: 900 1.95rem/1.55 var(--font-display);
+    color: var(--c-text);
+}
+
+/* barcode strip: two layered bar patterns for an irregular, code-like look */
+.ticket-voucher__barcode {
+    width: min(53.6rem, calc(100% - 4.4rem));
+    height: 4.2rem;
+    margin-bottom: 1rem;
+    background:
+        repeating-linear-gradient(
+            90deg,
+            var(--c-bg) 0,
+            var(--c-bg) 2px,
+            transparent 2px,
+            transparent 7px
+        ),
+        repeating-linear-gradient(
+            90deg,
+            transparent 0,
+            transparent 3px,
+            var(--c-bg) 3px,
+            var(--c-bg) 4px,
+            transparent 4px,
+            transparent 11px
+        );
+    opacity: 0.82;
+    border-radius: 0.8rem;
+}
+.ticket-voucher__note {
+    padding: 0 2.2rem 2rem;
+    text-align: center;
+    font: 400 1.18rem/1.55 var(--font-body);
+    color: var(--c-text-body);
+}
+
+/* === action buttons === */
+.result-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+.result-actions .btn {
+    min-height: 4.1rem;
+}
+
+@media (max-width: 48em) {
+    .ticket-voucher__body {
+        grid-template-columns: 1fr;
+    }
+    .ticket-voucher__head {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
