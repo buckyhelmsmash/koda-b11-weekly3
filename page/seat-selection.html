@@ -642,36 +642,102 @@
                     </section>
                 </div>
 
-                <aside class="order-summary" aria-label="Order summary">
-                    <h2 class="order-summary__title">Order summary</h2>
-                    <p class="order-summary__status">
-                        2 of 8 seats selected. Prices are per seat.
-                    </p>
+                <aside class="order-summary" aria-label="Your order">
+                    <header class="order-summary__header">
+                        <img
+                            src="../assets//icons/icon-show-ticket.svg"
+                            alt=""
+                        />
+                        <h2 class="order-summary__title">Your order</h2>
+                    </header>
+
+                    <div class="order-summary__seats">
+                        <span class="seat-badge">D4</span>
+                        <span class="seat-badge">D5</span>
+                    </div>
+
                     <div class="summary-row">
                         <span>Seats (2 × Rp 40.000)</span>
                         <span class="summary-row__value">Rp 80.000</span>
                     </div>
+
                     <div class="summary-row summary-row--discount">
                         <span>Promo discount</span>
                         <span class="summary-row__value">- Rp 15.000</span>
                     </div>
-                    <hr class="divider divider--dark" />
+
+                    <hr
+                        class="order-summary__divider order-summary__divider--dashed"
+                    />
+
                     <div class="summary-row summary-row--total">
                         <span>Total</span>
                         <span class="summary-row__value">Rp 65.000</span>
                     </div>
+
+                    <hr class="order-summary__divider" />
+
+                    <form class="promo-box" action="#" method="post">
+                        <input
+                            class="promo-box__input"
+                            type="text"
+                            name="promo"
+                            value="HEMAT15"
+                            placeholder="Promo code"
+                            aria-label="Promo code"
+                        />
+                        <button class="promo-box__btn" type="submit">
+                            Apply
+                        </button>
+                    </form>
+
+                    <div class="order-summary__try">
+                        <span class="order-summary__try-label">Try:</span>
+                        <button class="promo-pill" type="button">
+                            <span class="promo-pill__icon">%</span>
+                            <span>POPCORN10</span>
+                        </button>
+                        <button class="promo-pill" type="button">
+                            <img
+                                src="../assets//icons/icon-show-ticket.svg"
+                                alt=""
+                            />
+                            <span>HEMAT15</span>
+                        </button>
+                    </div>
+
+                    <div class="promo-toast" role="status">
+                        <img
+                            src="../assets//icons/icon-show-ticket.svg"
+                            alt=""
+                        />
+                        <span class="promo-toast__text"
+                            ><strong>HEMAT15</strong> applied, saving Rp
+                            15.000</span
+                        >
+                        <button
+                            class="promo-toast__close"
+                            type="button"
+                            aria-label="Remove promo code"
+                        >
+                            x
+                        </button>
+                    </div>
+
                     <a
                         class="btn btn--primary order-summary__cta"
                         href="payment.html"
-                        >Continue to payment</a
                     >
+                        <img src="../assets/icons/icon-cc.svg" alt="" />
+                        <span>Continue to payment</span>
+                    </a>
+
                     <p class="order-summary__note">
-                        <img
-                            class="icon icon--sm"
-                            src="../assets/icons/icon-signed-in.svg"
-                            alt=""
-                        />Payment comes next: choose a payment method on the
-                        payment page.
+                        <img src="../assets/icons/icon-shield.svg" alt="" />
+                        <span
+                            >Payment comes next: choose a payment method on the
+                            payment page.</span
+                        >
                     </p>
                 </aside>
             </div>
