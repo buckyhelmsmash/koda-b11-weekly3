@@ -86,6 +86,20 @@
     display: flex;
     gap: var(--sp-3);
 }
+.showtimes__note {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    padding-top: var(--sp-4);
+    border-top: 1px dashed var(--line-dark-strong);
+    font: 400 1.22rem/1.5 var(--font-body);
+    color: var(--c-text-body);
+}
+.showtimes__note .icon {
+    width: 1.2rem;
+    height: 1.2rem;
+    flex: none;
+}
 
 .marquee {
     margin-top: var(--sp-11);
@@ -95,4 +109,23 @@
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: var(--sp-6);
+}
+
+/* ---- no-showtime variant ---- */
+.showtimes__empty {
+    display: grid;
+    justify-items: center;
+    gap: var(--sp-4);
+    padding: var(--sp-9) var(--sp-6);
+    background: var(--c-surface);
+    border-radius: var(--r-lg);
+    box-shadow: var(--sh-soft);
+    text-align: center;
+    color: var(--c-text-body);
+}
+.showtimes__empty-title {
+    color: var(--c-text-body);
+}
+.showtimes__empty .icon--tile {
+    margin-bottom: var(--sp-1);
 }

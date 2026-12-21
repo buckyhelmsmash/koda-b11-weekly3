@@ -185,6 +185,22 @@
     align-items: center;
     justify-content: center;
 }
+.icon--round {
+    width: 4.2rem;
+    height: 4.2rem;
+    padding: 0.9rem;
+    background: var(--c-primary);
+    border-radius: 2rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+.icon-dark {
+    color: var(--c-text);
+}
+.icon-light {
+    color: var(--c-cream);
+}
 
 /* .overline */
 .overline {
