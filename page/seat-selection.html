@@ -102,61 +102,543 @@
 
                     <section class="seat-panel">
                         <div class="seat-legend">
-                            <span class="seat-legend__item"
-                                ><span class="seat"></span>Available</span
-                            >
-                            <span class="seat-legend__item"
-                                ><span class="seat seat--selected"></span
-                                >Selected</span
-                            >
-                            <span class="seat-legend__item"
-                                ><span class="seat seat--taken"></span
-                                >Taken</span
-                            >
-                            <span class="seat-legend__item"
-                                ><img
+                            <span class="seat-legend__item">
+                                <span class="seat seat--legend"></span>
+                                Available
+                            </span>
+                            <span class="seat-legend__item">
+                                <span
+                                    class="seat seat--legend seat--selected"
+                                ></span>
+                                Selected
+                            </span>
+                            <span class="seat-legend__item">
+                                <span class="seat seat--legend seat--taken"
+                                    >x</span
+                                >
+                                Taken
+                            </span>
+                            <span class="seat-legend__item">
+                                <img
                                     class="icon icon--sm"
                                     src="../assets/icons/icon-admin-categories.svg"
                                     alt=""
-                                />Max 8 seats</span
-                            >
+                                />
+                                Max 8 seats
+                            </span>
                         </div>
-                        <div
-                            class="seat-panel__screen"
-                            aria-hidden="true"
-                        ></div>
+
+                        <div class="seat-panel__screen" aria-label="Screen">
+                            <span>SCREEN</span>
+                        </div>
+
                         <div class="seat-panel__scroll">
                             <div
                                 class="seat-map"
                                 role="group"
                                 aria-label="Studio 2 seat map"
                             >
-                                <!-- generate rows A..F, 8 seats each; mark taken/selected with modifiers -->
-                                <button
-                                    class="seat"
-                                    type="button"
-                                    aria-label="Seat A1"
-                                >
-                                    A1
-                                </button>
-                                <button
-                                    class="seat seat--taken"
-                                    type="button"
-                                    aria-label="Seat A2 taken"
-                                    disabled
-                                ></button>
-                                <button
-                                    class="seat seat--selected"
-                                    type="button"
-                                    aria-label="Seat A3 selected"
-                                ></button>
-                                <!-- ... -->
+                                <!-- Row A -->
+                                <div class="seat-row">
+                                    <span class="seat-row__label">A</span>
+                                    <div class="seat-row__group">
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat A1"
+                                        >
+                                            1
+                                        </button>
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat A2"
+                                        >
+                                            2
+                                        </button>
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat A3"
+                                        >
+                                            3
+                                        </button>
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat A4"
+                                        >
+                                            4
+                                        </button>
+                                        <button
+                                            class="seat seat--taken"
+                                            type="button"
+                                            aria-label="Seat A5 taken"
+                                            disabled
+                                        >
+                                            x
+                                        </button>
+                                    </div>
+                                    <span
+                                        class="seat-row__aisle"
+                                        aria-hidden="true"
+                                    ></span>
+                                    <div class="seat-row__group">
+                                        <button
+                                            class="seat seat--taken"
+                                            type="button"
+                                            aria-label="Seat A6 taken"
+                                            disabled
+                                        >
+                                            x
+                                        </button>
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat A7"
+                                        >
+                                            7
+                                        </button>
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat A8"
+                                        >
+                                            8
+                                        </button>
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat A9"
+                                        >
+                                            9
+                                        </button>
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat A10"
+                                        >
+                                            10
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <!-- Row B -->
+                                <div class="seat-row">
+                                    <span class="seat-row__label">B</span>
+                                    <div class="seat-row__group">
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat B1"
+                                        >
+                                            1
+                                        </button>
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat B2"
+                                        >
+                                            2
+                                        </button>
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat B3"
+                                        >
+                                            3
+                                        </button>
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat B4"
+                                        >
+                                            4
+                                        </button>
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat B5"
+                                        >
+                                            5
+                                        </button>
+                                    </div>
+                                    <span
+                                        class="seat-row__aisle"
+                                        aria-hidden="true"
+                                    ></span>
+                                    <div class="seat-row__group">
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat B6"
+                                        >
+                                            6
+                                        </button>
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat B7"
+                                        >
+                                            7
+                                        </button>
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat B8"
+                                        >
+                                            8
+                                        </button>
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat B9"
+                                        >
+                                            9
+                                        </button>
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat B10"
+                                        >
+                                            10
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <!-- Row C -->
+                                <div class="seat-row">
+                                    <span class="seat-row__label">C</span>
+                                    <div class="seat-row__group">
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat C1"
+                                        >
+                                            1
+                                        </button>
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat C2"
+                                        >
+                                            2
+                                        </button>
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat C3"
+                                        >
+                                            3
+                                        </button>
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat C4"
+                                        >
+                                            4
+                                        </button>
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat C5"
+                                        >
+                                            5
+                                        </button>
+                                    </div>
+                                    <span
+                                        class="seat-row__aisle"
+                                        aria-hidden="true"
+                                    ></span>
+                                    <div class="seat-row__group">
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat C6"
+                                        >
+                                            6
+                                        </button>
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat C7"
+                                        >
+                                            7
+                                        </button>
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat C8"
+                                        >
+                                            8
+                                        </button>
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat C9"
+                                        >
+                                            9
+                                        </button>
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat C10"
+                                        >
+                                            10
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <!-- Row D -->
+                                <div class="seat-row">
+                                    <span class="seat-row__label">D</span>
+                                    <div class="seat-row__group">
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat D1"
+                                        >
+                                            1
+                                        </button>
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat D2"
+                                        >
+                                            2
+                                        </button>
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat D3"
+                                        >
+                                            3
+                                        </button>
+                                        <button
+                                            class="seat seat--selected"
+                                            type="button"
+                                            aria-label="Seat D4 selected"
+                                        >
+                                            4
+                                        </button>
+                                        <button
+                                            class="seat seat--selected"
+                                            type="button"
+                                            aria-label="Seat D5 selected"
+                                        >
+                                            5
+                                        </button>
+                                    </div>
+                                    <span
+                                        class="seat-row__aisle"
+                                        aria-hidden="true"
+                                    ></span>
+                                    <div class="seat-row__group">
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat D6"
+                                        >
+                                            6
+                                        </button>
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat D7"
+                                        >
+                                            7
+                                        </button>
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat D8"
+                                        >
+                                            8
+                                        </button>
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat D9"
+                                        >
+                                            9
+                                        </button>
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat D10"
+                                        >
+                                            10
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <!-- Row E -->
+                                <div class="seat-row">
+                                    <span class="seat-row__label">E</span>
+                                    <div class="seat-row__group">
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat E1"
+                                        >
+                                            1
+                                        </button>
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat E2"
+                                        >
+                                            2
+                                        </button>
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat E3"
+                                        >
+                                            3
+                                        </button>
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat E4"
+                                        >
+                                            4
+                                        </button>
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat E5"
+                                        >
+                                            5
+                                        </button>
+                                    </div>
+                                    <span
+                                        class="seat-row__aisle"
+                                        aria-hidden="true"
+                                    ></span>
+                                    <div class="seat-row__group">
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat E6"
+                                        >
+                                            6
+                                        </button>
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat E7"
+                                        >
+                                            7
+                                        </button>
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat E8"
+                                        >
+                                            8
+                                        </button>
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat E9"
+                                        >
+                                            9
+                                        </button>
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat E10"
+                                        >
+                                            10
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <!-- Row F -->
+                                <div class="seat-row">
+                                    <span class="seat-row__label">F</span>
+                                    <div class="seat-row__group">
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat F1"
+                                        >
+                                            1
+                                        </button>
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat F2"
+                                        >
+                                            2
+                                        </button>
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat F3"
+                                        >
+                                            3
+                                        </button>
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat F4"
+                                        >
+                                            4
+                                        </button>
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat F5"
+                                        >
+                                            5
+                                        </button>
+                                    </div>
+                                    <span
+                                        class="seat-row__aisle"
+                                        aria-hidden="true"
+                                    ></span>
+                                    <div class="seat-row__group">
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat F6"
+                                        >
+                                            6
+                                        </button>
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat F7"
+                                        >
+                                            7
+                                        </button>
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat F8"
+                                        >
+                                            8
+                                        </button>
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat F9"
+                                        >
+                                            9
+                                        </button>
+                                        <button
+                                            class="seat"
+                                            type="button"
+                                            aria-label="Seat F10"
+                                        >
+                                            10
+                                        </button>
+                                    </div>
+                                </div>
                             </div>
                         </div>
-                        <p class="seat-panel__hint">
-                            Tap a seat to pick it. Swipe or use arrow keys to
-                            move around the map.
-                        </p>
                     </section>
                 </div>
 
