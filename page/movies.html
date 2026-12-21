@@ -9,14 +9,15 @@
             href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
             rel="stylesheet"
         />
+        <title>All movies — CinePop</title>
         <link rel="stylesheet" href="../css/token.css" />
         <link rel="stylesheet" href="../css/base.css" />
         <link rel="stylesheet" href="../css/atmos.css" />
         <link rel="stylesheet" href="../css/molecules.css" />
         <link rel="stylesheet" href="../css/organisms.css" />
+        <link rel="stylesheet" href="../css/page/index.css" />
         <link rel="stylesheet" href="../css/page/movies.css" />
         <link rel="stylesheet" href="../css/responsive.css" />
-        <title>CinePop</title>
     </head>
     <body class="page-movies">
         <header class="site-header">
@@ -56,7 +57,8 @@
                             class="icon icon--sm"
                             src="../assets/icons/icon-movie-finder.svg"
                             alt=""
-                        />Movie finder
+                        />
+                        Movie finder
                     </p>
                     <h1 class="page-head__title">Browse all movies</h1>
                     <p class="page-head__desc">
@@ -64,26 +66,32 @@
                         sort the results. Pick a movie to see its showtimes.
                     </p>
                 </div>
-                <a class="btn btn--outline btn--sm" href="movies.html"
-                    >Clear filters</a
-                >
+                <a class="btn btn--outline btn--sm" href="movies.html">
+                    Clear filters
+                </a>
             </header>
 
             <div class="movies-layout">
                 <aside class="filters">
                     <header class="filters__head">
-                        <span class="icon--tile"
-                            ><img
+                        <span class="icon--tile">
+                            <img
                                 class="icon"
-                                src="../assets/icons/icon-setting.svg"
+                                src="../assets/icons/icon-setting-dark.svg"
                                 alt=""
-                        /></span>
+                            />
+                        </span>
                         <h2 class="filters__title">Filters</h2>
                         <button
-                            class="btn btn--secondary btn--sm filters__collapse"
+                            class="btn btn--outline btn--sm filters__collapse"
                             type="button"
                         >
-                            Collapse filters
+                            Collapse
+                            <img
+                                class="icon"
+                                src="../assets/icons/icon-chevron-up.svg"
+                                alt=""
+                            />
                         </button>
                     </header>
                     <p class="filters__note">
@@ -91,67 +99,518 @@
                         appear.
                     </p>
                     <form class="filters__form">
-                        <div class="filter-group">
-                            <legend>Search</legend>
-                            <input
-                                class="input"
-                                type="search"
-                                placeholder="Title, cast, or keyword"
-                            />
+                        <div class="field">
+                            <label class="field__label" for="filter-search"
+                                >Search movies</label
+                            >
+                            <div class="input-wrap input-wrap--search">
+                                <img
+                                    class="icon"
+                                    src="../assets/icons/icon-search-glass.svg"
+                                    alt=""
+                                />
+                                <input
+                                    id="filter-search"
+                                    class="input"
+                                    type="search"
+                                    placeholder="Title, genre, or rating"
+                                />
+                            </div>
                         </div>
-                        <div class="filter-group">
-                            <legend>Genre</legend>
-                            <label><input type="checkbox" /> Sci-Fi</label>
-                            <label><input type="checkbox" /> Action</label>
-                            <label><input type="checkbox" /> Drama</label>
-                            <label><input type="checkbox" /> Comedy</label>
+
+                        <div class="field">
+                            <label class="field__label" for="filter-rating"
+                                >Age rating</label
+                            >
+                            <div class="select-wrap">
+                                <select
+                                    id="filter-rating"
+                                    class="input input--select"
+                                >
+                                    <option value="">All ratings</option>
+                                    <option value="pg-13">PG-13</option>
+                                    <option value="r">R</option>
+                                    <option value="all">All ages</option>
+                                </select>
+                                <img
+                                    class="icon icon--chevron"
+                                    src="../assets/icons/icon-chevron-dark.svg"
+                                    alt=""
+                                />
+                            </div>
                         </div>
-                        <div class="filter-group">
-                            <legend>Rating</legend>
-                            <label><input type="checkbox" /> PG-13</label>
-                            <label><input type="checkbox" /> R</label>
-                            <label><input type="checkbox" /> All ages</label>
+
+                        <div class="field">
+                            <label class="field__label" for="filter-runtime"
+                                >Runtime</label
+                            >
+                            <div class="select-wrap">
+                                <select
+                                    id="filter-runtime"
+                                    class="input input--select"
+                                >
+                                    <option value="">Any runtime</option>
+                                    <option value="under-90">Under 90m</option>
+                                    <option value="90-120">90 - 120m</option>
+                                    <option value="over-120">Over 120m</option>
+                                </select>
+                                <img
+                                    class="icon icon--chevron"
+                                    src="../assets/icons/icon-chevron-dark.svg"
+                                    alt=""
+                                />
+                            </div>
                         </div>
-                        <div class="filter-group">
-                            <legend>Price range</legend>
-                            <input
-                                type="range"
-                                min="30000"
-                                max="100000"
-                                step="5000"
-                            />
+
+                        <div class="field">
+                            <label
+                                class="field__label"
+                                for="filter-availability"
+                                >Availability</label
+                            >
+                            <div class="select-wrap">
+                                <select
+                                    id="filter-availability"
+                                    class="input input--select"
+                                >
+                                    <option value="">Any availability</option>
+                                    <option value="now-showing">
+                                        Now Showing
+                                    </option>
+                                    <option value="coming-soon">
+                                        Coming Soon
+                                    </option>
+                                </select>
+                                <img
+                                    class="icon icon--chevron"
+                                    src="../assets/icons/icon-chevron-dark.svg"
+                                    alt=""
+                                />
+                            </div>
                         </div>
+
+                        <div class="field">
+                            <label class="field__label" for="filter-price"
+                                >Max price</label
+                            >
+                            <div class="select-wrap">
+                                <select
+                                    id="filter-price"
+                                    class="input input--select"
+                                >
+                                    <option value="">Any price</option>
+                                    <option value="40000">
+                                        Under Rp 40.000
+                                    </option>
+                                    <option value="50000">
+                                        Under Rp 50.000
+                                    </option>
+                                    <option value="60000">
+                                        Under Rp 60.000
+                                    </option>
+                                </select>
+                                <img
+                                    class="icon icon--chevron"
+                                    src="../assets/icons/icon-chevron-dark.svg"
+                                    alt=""
+                                />
+                            </div>
+                        </div>
+
+                        <div class="field">
+                            <label class="field__label" for="filter-sort"
+                                >Sort by</label
+                            >
+                            <div class="select-wrap">
+                                <select
+                                    id="filter-sort"
+                                    class="input input--select"
+                                >
+                                    <option value="featured">Featured</option>
+                                    <option value="rating">
+                                        Highest rated
+                                    </option>
+                                    <option value="title">Title A-Z</option>
+                                    <option value="newest">Newest</option>
+                                </select>
+                                <img
+                                    class="icon icon--chevron"
+                                    src="../assets/icons/icon-chevron-dark.svg"
+                                    alt=""
+                                />
+                            </div>
+                        </div>
+
+                        <fieldset class="filters__fieldset">
+                            <legend class="filters__legend">Genres</legend>
+                            <div class="genre-pills">
+                                <button
+                                    class="genre-pill genre-pill--active"
+                                    type="button"
+                                >
+                                    <img
+                                        class="icon icon--tag"
+                                        src="../assets/icons/icon-tag-light.svg"
+                                        alt=""
+                                    />
+                                    All genres
+                                </button>
+                                <button class="genre-pill" type="button">
+                                    <img
+                                        class="icon icon--tag"
+                                        src="../assets/icons/icon-tag-dark.svg"
+                                        alt=""
+                                    />
+                                    Action
+                                </button>
+                                <button class="genre-pill" type="button">
+                                    <img
+                                        class="icon icon--tag"
+                                        src="../assets/icons/icon-tag-dark.svg"
+                                        alt=""
+                                    />
+                                    Comedy
+                                </button>
+                                <button class="genre-pill" type="button">
+                                    <img
+                                        class="icon icon--tag"
+                                        src="../assets/icons/icon-tag-dark.svg"
+                                        alt=""
+                                    />
+                                    Sci-Fi
+                                </button>
+                                <button class="genre-pill" type="button">
+                                    <img
+                                        class="icon icon--tag"
+                                        src="../assets/icons/icon-tag-dark.svg"
+                                        alt=""
+                                    />
+                                    Drama
+                                </button>
+                                <button class="genre-pill" type="button">
+                                    <img
+                                        class="icon icon--tag"
+                                        src="../assets/icons/icon-tag-dark.svg"
+                                        alt=""
+                                    />
+                                    Horror
+                                </button>
+                                <button class="genre-pill" type="button">
+                                    <img
+                                        class="icon icon--tag"
+                                        src="../assets/icons/icon-tag-dark.svg"
+                                        alt=""
+                                    />
+                                    Animation
+                                </button>
+                                <button class="genre-pill" type="button">
+                                    <img
+                                        class="icon icon--tag"
+                                        src="../assets/icons/icon-tag-dark.svg"
+                                        alt=""
+                                    />
+                                    Adventure
+                                </button>
+                                <button class="genre-pill" type="button">
+                                    <img
+                                        class="icon icon--tag"
+                                        src="../assets/icons/icon-tag-dark.svg"
+                                        alt=""
+                                    />
+                                    Romance
+                                </button>
+                                <button class="genre-pill" type="button">
+                                    <img
+                                        class="icon icon--tag"
+                                        src="../assets/icons/icon-tag-dark.svg"
+                                        alt=""
+                                    />
+                                    Thriller
+                                </button>
+                                <button class="genre-pill" type="button">
+                                    <img
+                                        class="icon icon--tag"
+                                        src="../assets/icons/icon-tag-dark.svg"
+                                        alt=""
+                                    />
+                                    Crime
+                                </button>
+                            </div>
+                            <p class="filters__fieldset-note">
+                                Select one or more genres. Results include
+                                movies that match any selected genre.
+                            </p>
+                        </fieldset>
                     </form>
                 </aside>
 
                 <section class="results">
-                    <div class="results__toolbar">
-                        <span class="results__count">24 movies</span>
-                        <label class="results__sort"
-                            >Sort by
-                            <select class="input input--inline">
-                                <option>Now showing</option>
-                                <option>Title A–Z</option>
-                                <option>Price</option>
-                            </select>
-                        </label>
-                    </div>
                     <div class="movie-grid movie-grid--results">
-                        <!-- repeat movie-card (same as homepage Step 10) for each result -->
+                        <!-- 4 x movie-card, one per film: -->
+                        <article class="movie-card">
+                            <a
+                                class="movie-card__poster"
+                                href="page/detail.html"
+                            >
+                                <img
+                                    src="../assets/images/avengers-doomsday.jpg"
+                                    alt="Avengers: Doomsday poster"
+                                />
+                                <span class="badge badge--rating">PG-13</span>
+                                <span class="movie-card__next">
+                                    <img
+                                        class="icon icon--sm"
+                                        src="../assets/icons/icon-clock.svg"
+                                        alt=""
+                                    />
+                                    <span>Next: Tue, 22 Dec</span>
+                                </span>
+                            </a>
+                            <div class="movie-card__badges">
+                                <span class="badge badge--tone-green"
+                                    >Sci-Fi</span
+                                >
+                                <span class="badge badge--tone-beige"
+                                    >Action</span
+                                >
+                                <span class="badge badge--tone-gray">+1</span>
+                            </div>
+                            <h3 class="movie-card__title">
+                                <a href="page/detail.html"
+                                    >Avengers: Doomsday</a
+                                >
+                            </h3>
+                            <p class="movie-card__meta">
+                                <img
+                                    class="icon icon--sm"
+                                    src="../assets/icons/icon-clock.svg"
+                                    alt=""
+                                />
+                                2h 32m
+                            </p>
+                            <p class="movie-card__desc">
+                                Beloved heroes from three distinct universes are
+                                set on a deadly collision course and face an
+                                existential threat…
+                            </p>
+                            <div class="movie-card__footer">
+                                <p class="movie-card__price">
+                                    <span>From</span>
+                                    Rp 40.000
+                                </p>
+                                <a
+                                    class="btn btn--primary btn--sm"
+                                    href="page/seat-selection.html"
+                                >
+                                    Get tickets
+                                    <img
+                                        class="icon icon--sm"
+                                        src="../assets/icons/icon-arrow-right.svg"
+                                        alt=""
+                                    />
+                                </a>
+                            </div>
+                        </article>
+                        <article class="movie-card">
+                            <a
+                                class="movie-card__poster"
+                                href="page/detail.html"
+                            >
+                                <img
+                                    src="../assets/images/dune-part-three.jpg"
+                                    alt="Dune: Part Three poster"
+                                />
+                                <span class="badge badge--rating">PG-13</span>
+                                <span class="movie-card__next">
+                                    <img
+                                        class="icon icon--sm"
+                                        src="../assets/icons/icon-clock.svg"
+                                        alt=""
+                                    />
+                                    <span>Next: Tue, 22 Dec</span>
+                                </span>
+                            </a>
+                            <div class="movie-card__badges">
+                                <span class="badge badge--tone-green"
+                                    >Sci-Fi</span
+                                >
+                                <span class="badge badge--tone-beige"
+                                    >Drama</span
+                                >
+                            </div>
+                            <h3 class="movie-card__title">
+                                <a href="page/detail.html">Dune: Part Three</a>
+                            </h3>
+                            <p class="movie-card__meta">
+                                <img
+                                    class="icon icon--sm"
+                                    src="../assets/icons/icon-clock.svg"
+                                    alt=""
+                                />
+                                2h 31m
+                            </p>
+                            <p class="movie-card__desc">
+                                Paul Atreides walks a razor-thin line between
+                                prophecy and ruin as the desert once again
+                                decides who it answers to.
+                            </p>
+                            <div class="movie-card__footer">
+                                <p class="movie-card__price">
+                                    <span>From</span>
+                                    Rp 40.000
+                                </p>
+                                <a
+                                    class="btn btn--primary btn--sm"
+                                    href="page/seat-selection.html"
+                                >
+                                    Get tickets
+                                    <img
+                                        class="icon icon--sm"
+                                        src="../assets/icons/icon-arrow-right.svg"
+                                        alt=""
+                                    />
+                                </a>
+                            </div>
+                        </article>
+                        <article class="movie-card">
+                            <a
+                                class="movie-card__poster"
+                                href="page/detail.html"
+                            >
+                                <img
+                                    src="../assets/images/spider-man-brand-new-day.jpg"
+                                    alt="Spider-Man: Brand New Day poster"
+                                />
+                                <span class="badge badge--rating">PG-13</span>
+                                <span class="movie-card__next">
+                                    <img
+                                        class="icon icon--sm"
+                                        src="../assets/icons/icon-clock.svg"
+                                        alt=""
+                                    />
+                                    <span>Next: Tue, 22 Dec</span>
+                                </span>
+                            </a>
+                            <div class="movie-card__badges">
+                                <span class="badge badge--tone-beige"
+                                    >Action</span
+                                >
+                                <span class="badge badge--tone-green"
+                                    >Sci-Fi</span
+                                >
+                            </div>
+                            <h3 class="movie-card__title">
+                                <a href="page/detail.html"
+                                    >Spider-Man: Brand New Day</a
+                                >
+                            </h3>
+                            <p class="movie-card__meta">
+                                <img
+                                    class="icon icon--sm"
+                                    src="../assets/icons/icon-clock.svg"
+                                    alt=""
+                                />
+                                2h 25m
+                            </p>
+                            <p class="movie-card__desc">
+                                A new day, a new city, and the same old
+                                responsibility. Peter Parker tries to hold a
+                                normal life together.
+                            </p>
+                            <div class="movie-card__footer">
+                                <p class="movie-card__price">
+                                    <span>From</span>
+                                    Rp 40.000
+                                </p>
+                                <a
+                                    class="btn btn--primary btn--sm"
+                                    href="page/seat-selection.html"
+                                >
+                                    Get tickets
+                                    <img
+                                        class="icon icon--sm"
+                                        src="../assets/icons/icon-arrow-right.svg"
+                                        alt=""
+                                    />
+                                </a>
+                            </div>
+                        </article>
+                        <article class="movie-card">
+                            <a
+                                class="movie-card__poster"
+                                href="page/detail.html"
+                            >
+                                <img
+                                    src="../assets/images/project-hail-mary.jpg"
+                                    alt="Project Hail Mary poster"
+                                />
+                                <span class="badge badge--rating">PG-13</span>
+                                <span class="movie-card__next">
+                                    <img
+                                        class="icon icon--sm"
+                                        src="../assets/icons/icon-clock.svg"
+                                        alt=""
+                                    />
+                                    <span>Next: Tue, 22 Dec</span>
+                                </span>
+                            </a>
+                            <div class="movie-card__badges">
+                                <span class="badge badge--tone-green"
+                                    >Sci-Fi</span
+                                >
+                                <span class="badge badge--tone-beige"
+                                    >Adventure</span
+                                >
+                            </div>
+                            <h3 class="movie-card__title">
+                                <a href="page/detail.html">Project Hail Mary</a>
+                            </h3>
+                            <p class="movie-card__meta">
+                                <img
+                                    class="icon icon--sm"
+                                    src="../assets/icons/icon-clock.svg"
+                                    alt=""
+                                />
+                                2h 37m
+                            </p>
+                            <p class="movie-card__desc">
+                                An amnesiac astronaut wakes alone on a doomed
+                                mission and must save Earth with science, luck,
+                                and an unlikely friend.
+                            </p>
+                            <div class="movie-card__footer">
+                                <p class="movie-card__price">
+                                    <span>From</span>
+                                    Rp 40.000
+                                </p>
+                                <a
+                                    class="btn btn--primary btn--sm"
+                                    href="page/seat-selection.html"
+                                >
+                                    Get tickets
+                                    <img
+                                        class="icon icon--sm"
+                                        src="../assets/icons/icon-arrow-right.svg"
+                                        alt=""
+                                    />
+                                </a>
+                            </div>
+                        </article>
                     </div>
                     <nav class="pagination" aria-label="Movie results pages">
                         <a
                             class="btn btn--outline btn--sm"
                             href="movies.html"
                             aria-current="page"
-                            >1</a
                         >
-                        <a class="btn btn--outline btn--sm" href="movies.html"
-                            >2</a
-                        >
-                        <a class="btn btn--outline btn--sm" href="movies.html"
-                            >3</a
-                        >
+                            1
+                        </a>
+                        <a class="btn btn--outline btn--sm" href="movies.html">
+                            2
+                        </a>
+                        <a class="btn btn--outline btn--sm" href="movies.html">
+                            3
+                        </a>
                     </nav>
                 </section>
             </div>
