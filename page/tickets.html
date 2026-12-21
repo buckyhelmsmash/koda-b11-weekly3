@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="../css/token.css" />
+        <link rel="stylesheet" href="../css/base.css" />
+        <link rel="stylesheet" href="../css/atmos.css" />
+        <link rel="stylesheet" href="../css/molecules.css" />
+        <link rel="stylesheet" href="../css/organisms.css" />
+        <link rel="stylesheet" href="../css/page/tickets.css" />
+        <link rel="stylesheet" href="../css/responsive.css" />
+        <title>My Tickets — CinePop</title>
+    </head>
+    <body class="page-tickets">
+        <header class="site-header">
+            <div class="container site-header__inner">
+                <a class="logo" href="../index.html">
+                    <img
+                        class="logo__mark"
+                        src="../assets/icons/logo-header.svg"
+                        alt=""
+                    />
+                    <span class="logo__word"
+                        >Cine<span class="logo__accent">Pop</span></span
+                    >
+                </a>
+                <nav class="site-nav" aria-label="Main">
+                    <a class="pill" href="../index.html">
+                        <img
+                            class="icon"
+                            src="../assets/icons/icon-nav-film.svg"
+                            alt=""
+                        />Now Showing
+                    </a>
+                    <a class="pill" href="movies.html">Search movies</a>
+                    <a class="pill" href="user.html">Log in</a>
+                    <a class="btn btn--primary btn--sm" href="register.html"
+                        >Sign up</a
+                    >
+                </nav>
+            </div>
+        </header>
+
+        <main class="container">
+            <header class="tickets-head">
+                <div>
+                    <span class="tickets-head__eyebrow">
+                        <img
+                            class="icon icon--sm"
+                            src="../assets/icons/icon-show-ticket.svg"
+                            alt=""
+                        />
+                        My tickets
+                    </span>
+                    <h1 class="tickets-head__title">My Tickets</h1>
+                    <p class="tickets-head__desc">
+                        Every booking you have made: view the ticket, print it,
+                        or cancel an upcoming show.
+                    </p>
+                </div>
+
+                <nav class="ticket-filter" aria-label="Filter bookings">
+                    <a href="tickets.html" aria-current="page">All</a>
+                    <a href="tickets.html?filter=confirmed">Confirmed</a>
+                    <a href="tickets.html?filter=cancelled">Cancelled</a>
+                </nav>
+            </header>
+
+            <p class="tickets-stats">
+                4 bookings · 4 confirmed · 0 cancelled · Rp 362.000 spent
+            </p>
+
+            <div class="ticket-grid">
+                <!-- Card 1 -->
+                <article class="ticket-card">
+                    <header class="ticket-card__head">
+                        <span class="ticket-card__code">CP-DNKMN9</span>
+                        <span class="ticket-card__status">
+                            <img
+                                class="icon icon--sm"
+                                src="../assets/icons/icon-check.svg"
+                                alt=""
+                            />
+                            Confirmed
+                        </span>
+                    </header>
+                    <div class="ticket-card__body">
+                        <h2 class="ticket-card__title">Avengers: Doomsday</h2>
+                        <div class="ticket-card__meta">
+                            <span class="ticket-card__meta-item">
+                                <img
+                                    class="icon icon--sm"
+                                    src="../assets/icons/icon-stat-showtimes.svg"
+                                    alt=""
+                                />
+                                Tue, 22 Dec 2026 · 12:30
+                            </span>
+                            <span class="ticket-card__meta-item">
+                                <img
+                                    class="icon icon--sm"
+                                    src="../assets/icons/icon-nav-film.svg"
+                                    alt=""
+                                />
+                                Studio 2 - Velvet Room
+                            </span>
+                            <span class="ticket-card__meta-item">
+                                <img
+                                    class="icon icon--sm"
+                                    src="../assets/icons/icon-percentage.svg"
+                                    alt=""
+                                />
+                                Promo POPCORN10 · saved Rp 8.000
+                            </span>
+                        </div>
+                        <div class="ticket-card__seats">
+                            <span class="seat-badge">D4</span>
+                            <span class="seat-badge">D5</span>
+                        </div>
+                        <div class="ticket-card__footer">
+                            <div class="ticket-card__total">
+                                <span class="ticket-card__total-label">
+                                    Total paid
+                                </span>
+                                <span class="ticket-card__total-value">
+                                    Rp 72.000
+                                </span>
+                            </div>
+                            <div class="ticket-card__actions">
+                                <a
+                                    class="ticket-card__btn ticket-card__btn--view"
+                                    href="payment-result.html"
+                                >
+                                    <img
+                                        class="icon icon--sm"
+                                        src="../assets/icons/icon-eye.svg"
+                                        alt=""
+                                    />
+                                    View ticket
+                                </a>
+                                <button
+                                    class="ticket-card__btn ticket-card__btn--cancel"
+                                    type="button"
+                                >
+                                    Cancel
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 2 -->
+                <article class="ticket-card">
+                    <header class="ticket-card__head">
+                        <span class="ticket-card__code">CP-86EWNG</span>
+                        <span class="ticket-card__status">
+                            <img
+                                class="icon icon--sm"
+                                src="../assets/icons/icon-check.svg"
+                                alt=""
+                            />
+                            Confirmed
+                        </span>
+                    </header>
+                    <div class="ticket-card__body">
+                        <h2 class="ticket-card__title">Project Hail Mary</h2>
+                        <div class="ticket-card__meta">
+                            <span class="ticket-card__meta-item">
+                                <img
+                                    class="icon icon--sm"
+                                    src="../assets/icons/icon-stat-showtimes.svg"
+                                    alt=""
+                                />
+                                Tue, 22 Dec 2026 · 19:30
+                            </span>
+                            <span class="ticket-card__meta-item">
+                                <img
+                                    class="icon icon--sm"
+                                    src="../assets/icons/icon-nav-film.svg"
+                                    alt=""
+                                />
+                                Studio 2 - Velvet Room
+                            </span>
+                            <span class="ticket-card__meta-item">
+                                <img
+                                    class="icon icon--sm"
+                                    src="../assets/icons/icon-percentage.svg"
+                                    alt=""
+                                />
+                                Promo POPCORN10 · saved Rp 10.000
+                            </span>
+                        </div>
+                        <div class="ticket-card__seats">
+                            <span class="seat-badge">E7</span>
+                            <span class="seat-badge">E8</span>
+                        </div>
+                        <div class="ticket-card__footer">
+                            <div class="ticket-card__total">
+                                <span class="ticket-card__total-label">
+                                    Total paid
+                                </span>
+                                <span class="ticket-card__total-value">
+                                    Rp 90.000
+                                </span>
+                            </div>
+                            <div class="ticket-card__actions">
+                                <a
+                                    class="ticket-card__btn ticket-card__btn--view"
+                                    href="payment-result.html"
+                                >
+                                    <img
+                                        class="icon icon--sm"
+                                        src="../assets/icons/icon-eye.svg"
+                                        alt=""
+                                    />
+                                    View ticket
+                                </a>
+                                <button
+                                    class="ticket-card__btn ticket-card__btn--cancel"
+                                    type="button"
+                                >
+                                    Cancel
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 3 -->
+                <article class="ticket-card">
+                    <header class="ticket-card__head">
+                        <span class="ticket-card__code">CP-69V36P</span>
+                        <span class="ticket-card__status">
+                            <img
+                                class="icon icon--sm"
+                                src="../assets/icons/icon-check.svg"
+                                alt=""
+                            />
+                            Confirmed
+                        </span>
+                    </header>
+                    <div class="ticket-card__body">
+                        <h2 class="ticket-card__title">Dune: Part Three</h2>
+                        <div class="ticket-card__meta">
+                            <span class="ticket-card__meta-item">
+                                <img
+                                    class="icon icon--sm"
+                                    src="../assets/icons/icon-stat-showtimes.svg"
+                                    alt=""
+                                />
+                                Tue, 22 Dec 2026 · 16:00
+                            </span>
+                            <span class="ticket-card__meta-item">
+                                <img
+                                    class="icon icon--sm"
+                                    src="../assets/icons/icon-nav-film.svg"
+                                    alt=""
+                                />
+                                Studio 2 - Velvet Room
+                            </span>
+                        </div>
+                        <div class="ticket-card__seats">
+                            <span class="seat-badge">B4</span>
+                            <span class="seat-badge">B5</span>
+                            <span class="seat-badge">C4</span>
+                        </div>
+                        <div class="ticket-card__footer">
+                            <div class="ticket-card__total">
+                                <span class="ticket-card__total-label">
+                                    Total paid
+                                </span>
+                                <span class="ticket-card__total-value">
+                                    Rp 120.000
+                                </span>
+                            </div>
+                            <div class="ticket-card__actions">
+                                <a
+                                    class="ticket-card__btn ticket-card__btn--view"
+                                    href="payment-result.html"
+                                >
+                                    <img
+                                        class="icon icon--sm"
+                                        src="../assets/icons/icon-eye.svg"
+                                        alt=""
+                                    />
+                                    View ticket
+                                </a>
+                                <button
+                                    class="ticket-card__btn ticket-card__btn--cancel"
+                                    type="button"
+                                >
+                                    Cancel
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 4 -->
+                <article class="ticket-card">
+                    <header class="ticket-card__head">
+                        <span class="ticket-card__code">CP-KDZPUK</span>
+                        <span class="ticket-card__status">
+                            <img
+                                class="icon icon--sm"
+                                src="../assets/icons/icon-check.svg"
+                                alt=""
+                            />
+                            Confirmed
+                        </span>
+                    </header>
+                    <div class="ticket-card__body">
+                        <h2 class="ticket-card__title">Avengers: Doomsday</h2>
+                        <div class="ticket-card__meta">
+                            <span class="ticket-card__meta-item">
+                                <img
+                                    class="icon icon--sm"
+                                    src="../assets/icons/icon-stat-showtimes.svg"
+                                    alt=""
+                                />
+                                Tue, 22 Dec 2026 · 12:30
+                            </span>
+                            <span class="ticket-card__meta-item">
+                                <img
+                                    class="icon icon--sm"
+                                    src="../assets/icons/icon-nav-film.svg"
+                                    alt=""
+                                />
+                                Studio 2 - Velvet Room
+                            </span>
+                        </div>
+                        <div class="ticket-card__seats">
+                            <span class="seat-badge">A5</span>
+                            <span class="seat-badge">A6</span>
+                        </div>
+                        <div class="ticket-card__footer">
+                            <div class="ticket-card__total">
+                                <span class="ticket-card__total-label">
+                                    Total paid
+                                </span>
+                                <span class="ticket-card__total-value">
+                                    Rp 80.000
+                                </span>
+                            </div>
+                            <div class="ticket-card__actions">
+                                <a
+                                    class="ticket-card__btn ticket-card__btn--view"
+                                    href="payment-result.html"
+                                >
+                                    <img
+                                        class="icon icon--sm"
+                                        src="../assets/icons/icon-eye.svg"
+                                        alt=""
+                                    />
+                                    View ticket
+                                </a>
+                                <button
+                                    class="ticket-card__btn ticket-card__btn--cancel"
+                                    type="button"
+                                >
+                                    Cancel
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </main>
+
+        <footer class="site-footer">
+            <div class="container site-footer__inner">
+                <div class="site-footer__brand">
+                    <a class="logo logo--footer" href="../index.html">
+                        <img
+                            class="logo__mark"
+                            src="../assets/icons/logo-footer.svg"
+                            alt=""
+                        />
+                        <span class="logo__word"
+                            >Cine<span class="logo__accent">Pop</span></span
+                        >
+                    </a>
+                    <p class="site-footer__tagline">
+                        Pick tonight's movie, choose your seat, and walk in with
+                        a ticket already in your pocket.
+                    </p>
+                </div>
+                <nav class="site-footer__nav" aria-label="Explore">
+                    <p class="overline">Explore</p>
+                    <a href="../index.html">Now Showing</a>
+                    <a href="movies.html">Browse all movies</a>
+                    <a href="login.html">Log in</a>
+                    <a href="register.html">Sign up</a>
+                </nav>
+                <nav class="site-footer__nav" aria-label="Box office">
+                    <p class="overline">Box office</p>
+                    <a href="../admin/dashboard.html">Admin panel</a>
+                    <a href="../admin/showtimes.html">Schedules</a>
+                </nav>
+            </div>
+            <p class="site-footer__copy container">© 2026 CinePop.</p>
+        </footer>
+    </body>
+</html>
