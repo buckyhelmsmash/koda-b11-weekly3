@@ -58,7 +58,9 @@
     color: var(--c-text-soft);
     text-decoration: none;
     white-space: nowrap;
-    transition: background 0.15s, color 0.15s;
+    transition:
+        background 0.15s,
+        color 0.15s;
 }
 .ticket-filter a:first-child {
     border-left: none;
@@ -84,7 +86,7 @@
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 2.2rem;
-    align-items: start;
+    align-items: stretch;
 }
 
 /* === ticket card === */
@@ -94,6 +96,8 @@
     box-shadow: 0 12px 28px rgba(32, 40, 42, 0.26);
     overflow: hidden;
     color: var(--c-text);
+    display: flex;
+    flex-direction: column;
 }
 .ticket-card__head {
     display: flex;
@@ -127,6 +131,7 @@
 
 .ticket-card__body {
     padding: 1.6rem;
+    flex: 1;
 }
 .ticket-card__title {
     font: 700 1.98rem/1.15 var(--font-display);
@@ -169,7 +174,7 @@
     justify-content: space-between;
     gap: var(--sp-3);
     margin-top: 1rem;
-    padding: 1.4rem 0 0;
+    padding: 1.4rem 1.6rem 1.6rem;
     border-top: 1px dashed rgba(44, 54, 57, 0.24);
 }
 .ticket-card__total {
