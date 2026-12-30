@@ -177,7 +177,7 @@ define(["jquery", "lodash", "lib/storage", "lib/format"], function (
     const nav = $("<nav>", {
       class: "site-footer__nav",
       "aria-label": label,
-    }).append($("<p>", { class: "overline mb-[0.5rem]" }).text(label));
+    }).append($("<p>", { class: "label-overline mb-[0.5rem]" }).text(label));
     links.forEach(([text, href]) =>
       nav.append(
         $("<a>", { class: "footer-link", href: url(href) }).text(text),

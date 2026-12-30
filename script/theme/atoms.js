@@ -52,8 +52,8 @@ window.__css.push(`
 @utility icon--tile {
     @apply inline-flex items-center justify-center size-[2.625rem] p-[0.5625rem] bg-primary rounded-[0.8125rem];
 }
-@utility overline {
-    @apply font-body font-bold text-overline leading-[1.15] tracking-[0.12em] uppercase text-cream;
+@utility label-overline {
+    @apply font-body font-bold text-label leading-[1.15] tracking-[0.12em] uppercase text-cream;
 }
 @utility divider { @apply border-0 border-t border-dashed border-line-strong; }
 @utility divider--dark { @apply border-t-line-dark-strong; }

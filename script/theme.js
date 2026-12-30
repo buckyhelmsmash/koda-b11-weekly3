@@ -48,7 +48,7 @@
     --text-body: 1rem;
     --text-sm: 0.88125rem;
     --text-caption: 0.78125rem;
-    --text-overline: 0.71875rem;
+    --text-label: 0.71875rem;
 
     --radius-sm: 0.625rem;
     --radius-md: 0.875rem;
