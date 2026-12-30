@@ -3,25 +3,29 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="icon" href="assets/icons/logo-header.svg" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
         <link
             href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
             rel="stylesheet"
         />
-        <link rel="stylesheet" href="./css/token.css" />
-        <link rel="stylesheet" href="./css/base.css" />
-        <link rel="stylesheet" href="./css/atmos.css" />
-        <link rel="stylesheet" href="./css/molecules.css" />
-        <link rel="stylesheet" href="./css/organisms.css" />
-        <link rel="stylesheet" href="./css/page/index.css" />
-        <link rel="stylesheet" href="./css/responsive.css" />
+        <!--TODO: remove after refactor done-->
+        <link rel="stylesheet" href="./css/_legacy.css" />
+        <script defer src="./script/theme.js"></script>
+        <script defer src="./script/theme/atoms.js"></script>
+        <script defer src="./script/theme/molecules.js"></script>
+        <script defer src="./script/theme/organisms.js"></script>
+        <script
+            defer
+            src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"
+        ></script>
         <title>CinePop</title>
     </head>
-    <body class="page-home">
+    <body data-page="home">
         <main>
             <section class="hero">
-                <div class="container hero__inner">
+                <div class="shell hero__inner">
                     <div class="hero__copy">
                         <p class="eyebrow">
                             <img
@@ -180,7 +184,7 @@
             </section>
 
             <section class="how-it-works" id="how-it-works">
-                <div class="container">
+                <div class="shell">
                     <h2 class="section-title">Three taps to showtime</h2>
                     <p class="section-sub">
                         No queues, no printing, no stress.
@@ -233,7 +237,7 @@
             </section>
 
             <section class="now-showing">
-                <div class="container">
+                <div class="shell">
                     <div class="section-head">
                         <div>
                             <h2 class="section-title">Now Showing</h2>
@@ -505,7 +509,10 @@
             </section>
         </main>
 
-        <script src="./script/shared.js" defer></script>
-        <script src="./script/index.js" defer></script>
+        <script src="https://cdn.jsdelivr.net/npm/requirejs@2.3.7/require.min.js"></script>
+        <script src="./script/config.js" data-baseurl="script/"></script>
+        <script>
+            boot("pages/home");
+        </script>
     </body>
 </html>
