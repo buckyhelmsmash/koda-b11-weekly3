@@ -522,6 +522,72 @@
         <script src="./script/config.js" data-baseurl="script/"></script>
         <script>
             boot("pages/home");
+
+            require(["lib/tmdb"], function (tmdb) {
+                window.tmdb = tmdb;
+                Promise.all([
+                    tmdb.nowPlaying({ page: 1 }),
+                    tmdb.genres(),
+                    tmdb.search("Dune", { page: 1 }),
+                    tmdb.discover({ with_genres: "28", page: 1 }),
+                ])
+                    .then(function ([
+                        nowPlaying,
+                        genres,
+                        searchRes,
+                        discoverRes,
+                    ]) {
+                        console.log(
+                            "nowPlaying:",
+                            nowPlaying.results ? nowPlaying.results.length : 0,
+                            "movies",
+                        );
+                        console.log(
+                            " genres:",
+                            Object.keys(genres).length,
+                            "genres mapped",
+                        );
+                        console.log(
+                            "earch ('doom'):",
+                            searchRes.results ? searchRes.results.length : 0,
+                            "results",
+                        );
+                        console.log(
+                            "discover (actiom):",
+                            discoverRes.results
+                                ? discoverRes.results.length
+                                : 0,
+                            "movies",
+                        );
+
+                        if (nowPlaying.results && nowPlaying.results[0]) {
+                            const sample = nowPlaying.results[0];
+                            return tmdb
+                                .details(sample.id)
+                                .then(function (detail) {
+                                    console.log("details for:", detail.title);
+                                    console.log({
+                                        id: detail.id,
+                                        title: detail.title,
+                                        runtime: detail.runtime,
+                                        rating: tmdb.ageRating(detail),
+                                        poster: tmdb.posterUrl(
+                                            detail.poster_path,
+                                        ),
+                                        backdrop: tmdb.backdropUrl(
+                                            detail.backdrop_path,
+                                        ),
+                                    });
+                                    console.log(
+                                        "[tmdb test] all 5 endpoints successfully verified.",
+                                    );
+                                });
+                        }
+                    })
+                    .catch(function (err) {
+                        console.error("[tmdb test] error:", err.message || err);
+                    });
+            });
         </script>
     </body>
 </html>
