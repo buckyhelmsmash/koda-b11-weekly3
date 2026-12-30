@@ -41,12 +41,12 @@ define(["jquery", "lodash", "lib/storage", "lib/format"], function (
   function logo(footer) {
     return $("<a>", { class: "logo", href: url("index.html") }).append(
       $("<img>", {
-        class: footer ? "size-[2.375rem]" : "logo__mark",
+        class: footer ? "size-9" : "logo__mark",
         src: url(`assets/icons/${footer ? "logo-footer" : "logo-header"}.svg`),
         alt: "",
       }),
       $("<span>", {
-        class: footer ? "logo__word text-[1.35rem]" : "logo__word",
+        class: footer ? "logo__word text-xl" : "logo__word",
       }).append("Cine", $("<span>", { class: "logo__accent" }).text("Pop")),
     );
   }
@@ -177,7 +177,7 @@ define(["jquery", "lodash", "lib/storage", "lib/format"], function (
     const nav = $("<nav>", {
       class: "site-footer__nav",
       "aria-label": label,
-    }).append($("<p>", { class: "label-overline mb-[0.5rem]" }).text(label));
+    }).append($("<p>", { class: "label-overline mb-2" }).text(label));
     links.forEach(([text, href]) =>
       nav.append(
         $("<a>", { class: "footer-link", href: url(href) }).text(text),

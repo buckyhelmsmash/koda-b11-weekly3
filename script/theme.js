@@ -42,36 +42,16 @@
     --text-display: clamp(2.5rem, 3.4375vw, 4.35rem);
     --text-h1: clamp(2.125rem, 2.84375vw, 3.6rem);
     --text-h2: clamp(1.625rem, 1.85625vw, 2.35rem);
-    --text-h3: 1.21875rem;
-    --text-h4: 1.0375rem;
-    --text-body-lg: 1.1rem;
-    --text-body: 1rem;
-    --text-sm: 0.88125rem;
-    --text-caption: 0.78125rem;
-    --text-label: 0.71875rem;
-
-    --radius-sm: 0.625rem;
-    --radius-md: 0.875rem;
-    --radius-lg: 1.25rem;
-    --radius-xl: 1.75rem;
-    --radius-pill: 100rem;
 
     --shadow-card: 0 1rem 2.25rem rgb(32 40 42 / 0.3);
     --shadow-soft: 0 0.75rem 1.75rem rgb(32 40 42 / 0.26);
     --shadow-pop: 0 0.5rem 1.25rem rgb(32 40 42 / 0.22);
     --shadow-btn: 0 0.125rem 0.375rem rgb(32 40 42 / 0.18);
-
-    --spacing-frame: 79.0625rem;
-    --spacing-content: 93.75rem;
-    --spacing-gutter: 2.65625rem;
 }
 
 @layer base {
-    @media (min-width: 62em) {
-        html { font-size: clamp(14.4px, 1.268vw, 17.6px); }
-    }
     body {
-        @apply min-h-screen bg-bg text-text-soft font-body text-body leading-[1.55] antialiased;
+        @apply min-h-screen bg-bg text-text-soft font-body text-base leading-relaxed antialiased;
     }
     img, svg { @apply block max-w-full; }
     a { color: inherit; }
@@ -81,9 +61,7 @@
 }
 
 @utility shell {
-    width: min(var(--spacing-content), calc(100% - 2 * var(--spacing-gutter)));
-    margin-left: auto;
-    margin-right: auto;
+    @apply w-full max-w-[79rem] mx-auto px-4 sm:px-6 lg:px-8;
 }
 `);
   document.addEventListener("DOMContentLoaded", function () {

@@ -23,10 +23,12 @@
         <title>CinePop</title>
     </head>
     <body data-page="home">
-        <main>
-            <section class="hero">
-                <div class="shell hero__inner">
-                    <div class="hero__copy">
+        <main class="pt-8">
+            <section class="overflow-hidden pt-8">
+                <div
+                    class="shell grid gap-6 lg:grid-cols-[46fr_54fr] lg:items-center"
+                >
+                    <div class="grid justify-items-start gap-4">
                         <p class="eyebrow">
                             <img
                                 class="icon icon--sm"
@@ -35,18 +37,22 @@
                             />
                             Now showing in town
                         </p>
-                        <h1 class="hero__title">
+                        <h1
+                            class="font-display text-display font-extrabold leading-[1.02] text-surface"
+                        >
                             Big screen.
-                            <span class="hero__accent">Bigger</span>
+                            <span class="text-cream">Bigger</span>
                             <br />
-                            <span class="hero__accent-2">popcorn.</span>
+                            <span class="text-primary">popcorn.</span>
                         </h1>
-                        <p class="hero__desc">
+                        <p
+                            class="max-w-lg font-body text-lg leading-relaxed text-text-soft"
+                        >
                             Pick tonight's movie, choose your favorite seat from
                             a live seat map, and walk in with a ticket that's
                             already in your pocket.
                         </p>
-                        <div class="hero__cta">
+                        <div class="flex flex-wrap gap-2.5">
                             <a class="btn btn--primary" href="page/movies.html">
                                 Browse movies
                                 <img
@@ -64,7 +70,7 @@
                                 />
                             </a>
                         </div>
-                        <div class="hero__stats">
+                        <div class="flex flex-wrap gap-2.5">
                             <div class="stat-box">
                                 <span class="stat-box__value">50</span>
                                 <span class="stat-box__label">
@@ -85,24 +91,27 @@
                             </div>
                         </div>
                     </div>
-                    <div class="hero__collage" aria-hidden="true">
+                    <div
+                        class="relative min-h-130 sm:min-h-200 lg:min-h-150"
+                        aria-hidden="true"
+                    >
                         <img
-                            class="hero__deco hero__deco--1"
+                            class="absolute left-[2%] top-[10%] w-10"
                             src="assets/icons/deco-hero-1.svg"
                             alt=""
                         />
                         <img
-                            class="hero__deco hero__deco--2"
+                            class="absolute bottom-[8%] left-[72%] z-5 w-8"
                             src="assets/icons/deco-hero-2.svg"
                             alt=""
                         />
                         <img
-                            class="hero__deco hero__deco--3"
+                            class="absolute right-[2%] top-[12%] w-6"
                             src="assets/icons/deco-hero-3.svg"
                             alt=""
                         />
                         <a
-                            class="movie-card movie-card--hero hero__card hero__card--1"
+                            class="movie-card--hero absolute flex w-[clamp(9rem,38vw,16.9375rem)] flex-col left-0 top-[15%] z-2 -rotate-5"
                             href="page/detail.html"
                             tabindex="-1"
                         >
@@ -128,7 +137,7 @@
                             </span>
                         </a>
                         <a
-                            class="movie-card movie-card--hero hero__card hero__card--2"
+                            class="movie-card--hero absolute flex w-[clamp(10rem,42vw,18.75rem)] flex-col left-[15%] top-0 z-3"
                             href="page/detail.html"
                             tabindex="-1"
                         >
@@ -154,7 +163,7 @@
                             </span>
                         </a>
                         <a
-                            class="movie-card movie-card--hero hero__card hero__card--3"
+                            class="movie-card--hero absolute flex w-[clamp(9rem,38vw,16.9375rem)] flex-col left-[40%] top-[15%] z-1 rotate-5"
                             href="page/detail.html"
                             tabindex="-1"
                         >
@@ -183,13 +192,13 @@
                 </div>
             </section>
 
-            <section class="how-it-works" id="how-it-works">
+            <section class="py-8" id="how-it-works">
                 <div class="shell">
                     <h2 class="section-title">Three taps to showtime</h2>
                     <p class="section-sub">
                         No queues, no printing, no stress.
                     </p>
-                    <div class="how-it-works__grid">
+                    <div class="mt-5.5 grid gap-4 md:grid-cols-3">
                         <article class="step-card">
                             <span class="icon--tile">
                                 <img
@@ -236,7 +245,7 @@
                 </div>
             </section>
 
-            <section class="now-showing">
+            <section class="pb-8">
                 <div class="shell">
                     <div class="section-head">
                         <div>
@@ -299,7 +308,7 @@
                             <p class="movie-card__desc">
                                 Beloved heroes from three distinct universes are
                                 set on a deadly collision course and face an
-                                existential threat…
+                                existential threat...
                             </p>
                             <div class="movie-card__footer">
                                 <p class="movie-card__price">
