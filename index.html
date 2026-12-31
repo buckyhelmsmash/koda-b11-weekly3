@@ -110,84 +110,34 @@
                             src="assets/icons/deco-hero-3.svg"
                             alt=""
                         />
-                        <a
-                            class="movie-card--hero absolute flex w-[clamp(9rem,38vw,16.9375rem)] flex-col left-0 top-[15%] z-2 -rotate-5"
-                            href="page/detail.html"
-                            tabindex="-1"
+                        <!-- 3 x skeleton hero cards: left (-rotate-5), center, right (rotate-5) -->
+                        <div
+                            class="movie-card--hero animate-pulse absolute flex w-[clamp(9rem,38vw,16.9375rem)] flex-col left-0 top-[15%] z-2 -rotate-5"
                         >
-                            <span class="movie-card__poster">
-                                <span class="badge badge--genre">PG-13</span>
-                                <img
-                                    src="assets/images/avengers-doomsday.jpg"
-                                    alt="Avengers: Doomsday poster"
-                                />
-                            </span>
-                            <span class="movie-card__info">
-                                <span class="movie-card__title"
-                                    >Avengers: Doomsday</span
-                                >
-                                <span class="movie-card__meta">
-                                    <img
-                                        class="icon icon--sm"
-                                        src="assets/icons/icon-clock.svg"
-                                        alt=""
-                                    />
-                                    <span>2h 32m</span>
-                                </span>
-                            </span>
-                        </a>
-                        <a
-                            class="movie-card--hero absolute flex w-[clamp(10rem,42vw,18.75rem)] flex-col left-[15%] top-0 z-3"
-                            href="page/detail.html"
-                            tabindex="-1"
+                            <div class="movie-card__poster bg-panel"></div>
+                            <div class="movie-card__info gap-2">
+                                <div class="h-3.5 w-3/4 bg-chip rounded"></div>
+                                <div class="h-3 w-1/2 bg-chip rounded"></div>
+                            </div>
+                        </div>
+                        <div
+                            class="movie-card--hero animate-pulse absolute flex w-[clamp(10rem,42vw,18.75rem)] flex-col left-[15%] top-0 z-3"
                         >
-                            <span class="movie-card__poster">
-                                <span class="badge badge--genre">PG-13</span>
-                                <img
-                                    src="assets/images/dune-part-three.jpg"
-                                    alt="Dune: Part Three poster"
-                                />
-                            </span>
-                            <span class="movie-card__info">
-                                <span class="movie-card__title"
-                                    >Dune: Part Three</span
-                                >
-                                <span class="movie-card__meta">
-                                    <img
-                                        class="icon icon--sm"
-                                        src="assets/icons/icon-clock.svg"
-                                        alt=""
-                                    />
-                                    <span>2h 31m</span>
-                                </span>
-                            </span>
-                        </a>
-                        <a
-                            class="movie-card--hero absolute flex w-[clamp(9rem,38vw,16.9375rem)] flex-col left-[40%] top-[15%] z-1 rotate-5"
-                            href="page/detail.html"
-                            tabindex="-1"
+                            <div class="movie-card__poster bg-panel"></div>
+                            <div class="movie-card__info gap-2">
+                                <div class="h-3.5 w-3/4 bg-chip rounded"></div>
+                                <div class="h-3 w-1/2 bg-chip rounded"></div>
+                            </div>
+                        </div>
+                        <div
+                            class="movie-card--hero animate-pulse absolute flex w-[clamp(9rem,38vw,16.9375rem)] flex-col left-[40%] top-[15%] z-1 rotate-5"
                         >
-                            <span class="movie-card__poster">
-                                <span class="badge badge--genre">PG-13</span>
-                                <img
-                                    src="assets/images/project-hail-mary.jpg"
-                                    alt="Project Hail Mary poster"
-                                />
-                            </span>
-                            <span class="movie-card__info">
-                                <span class="movie-card__title"
-                                    >Project Hail Mary</span
-                                >
-                                <span class="movie-card__meta">
-                                    <img
-                                        class="icon icon--sm"
-                                        src="assets/icons/icon-clock.svg"
-                                        alt=""
-                                    />
-                                    <span>2h 37m</span>
-                                </span>
-                            </span>
-                        </a>
+                            <div class="movie-card__poster bg-panel"></div>
+                            <div class="movie-card__info gap-2">
+                                <div class="h-3.5 w-3/4 bg-chip rounded"></div>
+                                <div class="h-3 w-1/2 bg-chip rounded"></div>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </section>
@@ -263,267 +213,120 @@
                         </a>
                     </div>
                     <div class="movie-grid" data-now-showing-grid>
-                        <!-- 4 x movie-card, one per film: -->
-                        <article class="movie-card">
-                            <a
-                                class="movie-card__poster"
-                                href="page/detail.html"
-                            >
-                                <img
-                                    src="assets/images/avengers-doomsday.jpg"
-                                    alt="Avengers: Doomsday poster"
-                                />
-                                <span class="badge badge--rating">PG-13</span>
-                                <span class="movie-card__next">
-                                    <img
-                                        class="icon icon--sm"
-                                        src="assets/icons/icon-clock.svg"
-                                        alt=""
-                                    />
-                                    <span>Next: Tue, 22 Dec</span>
-                                </span>
-                            </a>
-                            <div class="movie-card__body">
-                                <div class="movie-card__badges">
-                                    <span class="badge badge--tone-green"
-                                        >Sci-Fi</span
-                                    >
-                                    <span class="badge badge--tone-beige"
-                                        >Action</span
-                                    >
-                                    <span class="badge badge--tone-gray"
-                                        >+1</span
-                                    >
+                        <!-- 4 x skeleton movie cards -->
+                        <article class="movie-card animate-pulse">
+                            <div class="movie-card__poster bg-panel"></div>
+                            <div class="movie-card__body gap-3">
+                                <div class="flex gap-2">
+                                    <div
+                                        class="h-5 w-14 bg-chip rounded-full"
+                                    ></div>
+                                    <div
+                                        class="h-5 w-14 bg-chip rounded-full"
+                                    ></div>
                                 </div>
-                                <h3 class="movie-card__title">
-                                    <a href="page/detail.html"
-                                        >Avengers: Doomsday</a
-                                    >
-                                </h3>
-                                <p class="movie-card__meta">
-                                    <img
-                                        class="icon icon--sm"
-                                        src="assets/icons/icon-clock.svg"
-                                        alt=""
-                                    />
-                                    2h 32m
-                                </p>
-                                <p class="movie-card__desc">
-                                    Beloved heroes from three distinct universes
-                                    are set on a deadly collision course and
-                                    face an existential threat...
-                                </p>
-                                <div class="movie-card__footer">
-                                    <p class="movie-card__price">
-                                        <span>From</span>
-                                        Rp 40.000
-                                    </p>
-                                    <a
-                                        class="btn btn--primary btn--sm"
-                                        href="page/seat-selection.html"
-                                    >
-                                        Get tickets
-                                        <img
-                                            class="icon icon--sm"
-                                            src="assets/icons/icon-arrow-right.svg"
-                                            alt=""
-                                        />
-                                    </a>
+                                <div class="h-4 w-3/4 bg-chip rounded"></div>
+                                <div class="h-3 w-1/3 bg-chip rounded"></div>
+                                <div class="space-y-1.5 py-1">
+                                    <div
+                                        class="h-2.5 w-full bg-chip rounded"
+                                    ></div>
+                                    <div
+                                        class="h-2.5 w-5/6 bg-chip rounded"
+                                    ></div>
+                                </div>
+                                <div class="movie-card__footer pt-3 mt-auto">
+                                    <div class="h-5 w-16 bg-chip rounded"></div>
+                                    <div
+                                        class="h-8 w-24 bg-chip rounded-full"
+                                    ></div>
                                 </div>
                             </div>
                         </article>
-                        <article class="movie-card">
-                            <a
-                                class="movie-card__poster"
-                                href="page/detail.html"
-                            >
-                                <img
-                                    src="assets/images/dune-part-three.jpg"
-                                    alt="Dune: Part Three poster"
-                                />
-                                <span class="badge badge--rating">PG-13</span>
-                                <span class="movie-card__next">
-                                    <img
-                                        class="icon icon--sm"
-                                        src="assets/icons/icon-clock.svg"
-                                        alt=""
-                                    />
-                                    <span>Next: Tue, 22 Dec</span>
-                                </span>
-                            </a>
-                            <div class="movie-card__body">
-                                <div class="movie-card__badges">
-                                    <span class="badge badge--tone-green"
-                                        >Sci-Fi</span
-                                    >
-                                    <span class="badge badge--tone-beige"
-                                        >Drama</span
-                                    >
+                        <article class="movie-card animate-pulse">
+                            <div class="movie-card__poster bg-panel"></div>
+                            <div class="movie-card__body gap-3">
+                                <div class="flex gap-2">
+                                    <div
+                                        class="h-5 w-14 bg-chip rounded-full"
+                                    ></div>
+                                    <div
+                                        class="h-5 w-14 bg-chip rounded-full"
+                                    ></div>
                                 </div>
-                                <h3 class="movie-card__title">
-                                    <a href="page/detail.html"
-                                        >Dune: Part Three</a
-                                    >
-                                </h3>
-                                <p class="movie-card__meta">
-                                    <img
-                                        class="icon icon--sm"
-                                        src="assets/icons/icon-clock.svg"
-                                        alt=""
-                                    />
-                                    2h 31m
-                                </p>
-                                <p class="movie-card__desc">
-                                    Paul Atreides walks a razor-thin line
-                                    between prophecy and ruin as the desert once
-                                    again decides who it answers to.
-                                </p>
-                                <div class="movie-card__footer">
-                                    <p class="movie-card__price">
-                                        <span>From</span>
-                                        Rp 40.000
-                                    </p>
-                                    <a
-                                        class="btn btn--primary btn--sm"
-                                        href="page/seat-selection.html"
-                                    >
-                                        Get tickets
-                                        <img
-                                            class="icon icon--sm"
-                                            src="assets/icons/icon-arrow-right.svg"
-                                            alt=""
-                                        />
-                                    </a>
+                                <div class="h-4 w-3/4 bg-chip rounded"></div>
+                                <div class="h-3 w-1/3 bg-chip rounded"></div>
+                                <div class="space-y-1.5 py-1">
+                                    <div
+                                        class="h-2.5 w-full bg-chip rounded"
+                                    ></div>
+                                    <div
+                                        class="h-2.5 w-5/6 bg-chip rounded"
+                                    ></div>
+                                </div>
+                                <div class="movie-card__footer pt-3 mt-auto">
+                                    <div class="h-5 w-16 bg-chip rounded"></div>
+                                    <div
+                                        class="h-8 w-24 bg-chip rounded-full"
+                                    ></div>
                                 </div>
                             </div>
                         </article>
-                        <article class="movie-card">
-                            <a
-                                class="movie-card__poster"
-                                href="page/detail.html"
-                            >
-                                <img
-                                    src="assets/images/spider-man-brand-new-day.jpg"
-                                    alt="Spider-Man: Brand New Day poster"
-                                />
-                                <span class="badge badge--rating">PG-13</span>
-                                <span class="movie-card__next">
-                                    <img
-                                        class="icon icon--sm"
-                                        src="assets/icons/icon-clock.svg"
-                                        alt=""
-                                    />
-                                    <span>Next: Tue, 22 Dec</span>
-                                </span>
-                            </a>
-                            <div class="movie-card__body">
-                                <div class="movie-card__badges">
-                                    <span class="badge badge--tone-beige"
-                                        >Action</span
-                                    >
-                                    <span class="badge badge--tone-green"
-                                        >Sci-Fi</span
-                                    >
+                        <article class="movie-card animate-pulse">
+                            <div class="movie-card__poster bg-panel"></div>
+                            <div class="movie-card__body gap-3">
+                                <div class="flex gap-2">
+                                    <div
+                                        class="h-5 w-14 bg-chip rounded-full"
+                                    ></div>
+                                    <div
+                                        class="h-5 w-14 bg-chip rounded-full"
+                                    ></div>
                                 </div>
-                                <h3 class="movie-card__title">
-                                    <a href="page/detail.html"
-                                        >Spider-Man: Brand New Day</a
-                                    >
-                                </h3>
-                                <p class="movie-card__meta">
-                                    <img
-                                        class="icon icon--sm"
-                                        src="assets/icons/icon-clock.svg"
-                                        alt=""
-                                    />
-                                    2h 25m
-                                </p>
-                                <p class="movie-card__desc">
-                                    A new day, a new city, and the same old
-                                    responsibility. Peter Parker tries to hold a
-                                    normal life together.
-                                </p>
-                                <div class="movie-card__footer">
-                                    <p class="movie-card__price">
-                                        <span>From</span>
-                                        Rp 40.000
-                                    </p>
-                                    <a
-                                        class="btn btn--primary btn--sm"
-                                        href="page/seat-selection.html"
-                                    >
-                                        Get tickets
-                                        <img
-                                            class="icon icon--sm"
-                                            src="assets/icons/icon-arrow-right.svg"
-                                            alt=""
-                                        />
-                                    </a>
+                                <div class="h-4 w-3/4 bg-chip rounded"></div>
+                                <div class="h-3 w-1/3 bg-chip rounded"></div>
+                                <div class="space-y-1.5 py-1">
+                                    <div
+                                        class="h-2.5 w-full bg-chip rounded"
+                                    ></div>
+                                    <div
+                                        class="h-2.5 w-5/6 bg-chip rounded"
+                                    ></div>
+                                </div>
+                                <div class="movie-card__footer pt-3 mt-auto">
+                                    <div class="h-5 w-16 bg-chip rounded"></div>
+                                    <div
+                                        class="h-8 w-24 bg-chip rounded-full"
+                                    ></div>
                                 </div>
                             </div>
                         </article>
-                        <article class="movie-card">
-                            <a
-                                class="movie-card__poster"
-                                href="page/detail.html"
-                            >
-                                <img
-                                    src="assets/images/project-hail-mary.jpg"
-                                    alt="Project Hail Mary poster"
-                                />
-                                <span class="badge badge--rating">PG-13</span>
-                                <span class="movie-card__next">
-                                    <img
-                                        class="icon icon--sm"
-                                        src="assets/icons/icon-clock.svg"
-                                        alt=""
-                                    />
-                                    <span>Next: Tue, 22 Dec</span>
-                                </span>
-                            </a>
-                            <div class="movie-card__body">
-                                <div class="movie-card__badges">
-                                    <span class="badge badge--tone-green"
-                                        >Sci-Fi</span
-                                    >
-                                    <span class="badge badge--tone-beige"
-                                        >Adventure</span
-                                    >
+                        <article class="movie-card animate-pulse">
+                            <div class="movie-card__poster bg-panel"></div>
+                            <div class="movie-card__body gap-3">
+                                <div class="flex gap-2">
+                                    <div
+                                        class="h-5 w-14 bg-chip rounded-full"
+                                    ></div>
+                                    <div
+                                        class="h-5 w-14 bg-chip rounded-full"
+                                    ></div>
                                 </div>
-                                <h3 class="movie-card__title">
-                                    <a href="page/detail.html"
-                                        >Project Hail Mary</a
-                                    >
-                                </h3>
-                                <p class="movie-card__meta">
-                                    <img
-                                        class="icon icon--sm"
-                                        src="assets/icons/icon-clock.svg"
-                                        alt=""
-                                    />
-                                    2h 37m
-                                </p>
-                                <p class="movie-card__desc">
-                                    An amnesiac astronaut wakes alone on a
-                                    doomed mission and must save Earth with
-                                    science, luck, and an unlikely friend.
-                                </p>
-                                <div class="movie-card__footer">
-                                    <p class="movie-card__price">
-                                        <span>From</span>
-                                        Rp 40.000
-                                    </p>
-                                    <a
-                                        class="btn btn--primary btn--sm"
-                                        href="page/seat-selection.html"
-                                    >
-                                        Get tickets
-                                        <img
-                                            class="icon icon--sm"
-                                            src="assets/icons/icon-arrow-right.svg"
-                                            alt=""
-                                        />
-                                    </a>
+                                <div class="h-4 w-3/4 bg-chip rounded"></div>
+                                <div class="h-3 w-1/3 bg-chip rounded"></div>
+                                <div class="space-y-1.5 py-1">
+                                    <div
+                                        class="h-2.5 w-full bg-chip rounded"
+                                    ></div>
+                                    <div
+                                        class="h-2.5 w-5/6 bg-chip rounded"
+                                    ></div>
+                                </div>
+                                <div class="movie-card__footer pt-3 mt-auto">
+                                    <div class="h-5 w-16 bg-chip rounded"></div>
+                                    <div
+                                        class="h-8 w-24 bg-chip rounded-full"
+                                    ></div>
                                 </div>
                             </div>
                         </article>
