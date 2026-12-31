@@ -10,12 +10,15 @@ window.__css.push(`
     .movie-card__meta .icon--sm { @apply size-2.5; }
 }
 @utility movie-card {
-    @apply flex flex-col gap-3 p-3 bg-surface rounded-xl shadow-soft;
+    @apply flex flex-col overflow-hidden bg-surface rounded-2xl shadow-soft;
 }
 @utility movie-card__poster {
-    @apply relative block aspect-[2/3] rounded-lg overflow-hidden bg-linear-[139deg] from-panel to-bg;
+    @apply relative block w-full aspect-[2/3] overflow-hidden bg-linear-[139deg] from-panel to-bg;
     img { @apply size-full object-cover; }
     .badge { @apply absolute top-2.5 right-2.5; }
+}
+@utility movie-card__body {
+    @apply flex flex-col flex-auto gap-3 p-4;
 }
 @utility movie-card__next {
     @apply absolute left-2.5 bottom-3 inline-flex items-center gap-1.5

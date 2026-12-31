@@ -202,14 +202,16 @@ define(["jquery", "lib/format", "lib/schedule", "lib/tmdb"], function (
       ),
     );
 
-    return article.append(
-      posterLink,
+    /* body container */
+    const bodyEl = $("<div>", { class: "movie-card__body" }).append(
       badgesWrap,
       titleEl,
       metaEl,
       descEl,
       footerEl,
     );
+
+    return article.append(posterLink, bodyEl);
   }
 
   return {
