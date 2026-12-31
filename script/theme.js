@@ -64,7 +64,12 @@
     @apply w-full max-w-[79rem] mx-auto px-4 sm:px-6 lg:px-8;
 }
 `);
-  document.addEventListener("DOMContentLoaded", function () {
+  window.__applyTheme = function () {
     style.textContent = window.__css.join("\n");
+  };
+  document.addEventListener("DOMContentLoaded", function () {
+    if (!style.textContent) {
+      window.__applyTheme();
+    }
   });
 })();

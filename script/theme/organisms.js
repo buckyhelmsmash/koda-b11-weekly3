@@ -72,3 +72,6 @@ window.__css.push(`
     @apply grid gap-6 sm:grid-cols-2 lg:grid-cols-4;
 }
 `);
+if (typeof window.__applyTheme === "function") {
+  window.__applyTheme();
+}

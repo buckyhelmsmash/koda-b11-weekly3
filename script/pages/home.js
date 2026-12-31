@@ -83,7 +83,7 @@ define(["jquery", "lib/tmdb", "components/movie-card"], function (
 
     const $iconWrap = $("<span>", {
       class:
-        "inline-flex items-center justify-center size-12 bg-chip border border-line-soft rounded-full mb-1",
+        "inline-flex items-center justify-center size-12 bg-surface-alt border border-line-dark rounded-full mb-1",
     }).append($("<img>", { class: "icon", src: iconSrc, alt: "" }));
 
     const $title = $("<h3>", {
@@ -91,7 +91,7 @@ define(["jquery", "lib/tmdb", "components/movie-card"], function (
     }).text(options.title || "");
 
     const $desc = $("<p>", {
-      class: "max-w-md font-body text-sm leading-relaxed text-text-soft",
+      class: "max-w-md font-body text-sm leading-relaxed text-text-body",
     }).text(options.description || "");
 
     $card.append($iconWrap, $title, $desc);
