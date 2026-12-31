@@ -222,6 +222,43 @@ define(["jquery", "lib/format", "lib/schedule", "lib/tmdb"], function (
     return article.append(posterLink, bodyEl);
   }
 
+  function renderSkeleton(options = {}) {
+    if (options.variant === "hero") {
+      return $("<div>", {
+        class:
+          `movie-card--hero animate-pulse ${options.className || ""}`.trim(),
+      }).append(
+        $("<div>", { class: "movie-card__poster bg-panel" }),
+        $("<div>", { class: "movie-card__info gap-2" }).append(
+          $("<div>", { class: "h-3.5 w-3/4 bg-chip rounded" }),
+          $("<div>", { class: "h-3 w-1/2 bg-chip rounded" }),
+        ),
+      );
+    }
+
+    return $("<article>", {
+      class: `movie-card animate-pulse ${options.className || ""}`.trim(),
+    }).append(
+      $("<div>", { class: "movie-card__poster bg-panel" }),
+      $("<div>", { class: "movie-card__body gap-3" }).append(
+        $("<div>", { class: "flex gap-2" }).append(
+          $("<div>", { class: "h-5 w-14 bg-chip rounded-full" }),
+          $("<div>", { class: "h-5 w-14 bg-chip rounded-full" }),
+        ),
+        $("<div>", { class: "h-4 w-3/4 bg-chip rounded" }),
+        $("<div>", { class: "h-3 w-1/3 bg-chip rounded" }),
+        $("<div>", { class: "space-y-1.5 py-1" }).append(
+          $("<div>", { class: "h-2.5 w-full bg-chip rounded" }),
+          $("<div>", { class: "h-2.5 w-5/6 bg-chip rounded" }),
+        ),
+        $("<div>", { class: "movie-card__footer pt-3 mt-auto" }).append(
+          $("<div>", { class: "h-5 w-16 bg-chip rounded" }),
+          $("<div>", { class: "h-8 w-24 bg-chip rounded-full" }),
+        ),
+      ),
+    );
+  }
+
   return {
     render(movie, options = {}) {
       if (options.variant === "hero") {
@@ -231,6 +268,9 @@ define(["jquery", "lib/format", "lib/schedule", "lib/tmdb"], function (
         return renderHorizontal(movie, options);
       }
       return renderDefault(movie, options);
+    },
+    skeleton(options = {}) {
+      return renderSkeleton(options);
     },
   };
 });
