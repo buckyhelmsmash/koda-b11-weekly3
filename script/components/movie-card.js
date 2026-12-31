@@ -25,10 +25,18 @@ define(["jquery", "lib/format", "lib/schedule", "lib/tmdb"], function (
 
   function resolveGenres(movie, genreMap) {
     if (Array.isArray(movie.genres)) {
-      return movie.genres.map((g) => (typeof g === "string" ? g : g.name));
+      return movie.genres
+        .map((g) => {
+          const name = typeof g === "string" ? g : g.name;
+          return name === "Science Fiction" ? "Sci-Fi" : name;
+        })
+        .filter(Boolean);
     }
     if (Array.isArray(movie.genre_ids) && genreMap) {
-      return movie.genre_ids.map((id) => genreMap[id] || id).filter(Boolean);
+      return movie.genre_ids
+        .map((id) => genreMap[id] || id)
+        .map((name) => (name === "Science Fiction" ? "Sci-Fi" : name))
+        .filter(Boolean);
     }
     return [];
   }

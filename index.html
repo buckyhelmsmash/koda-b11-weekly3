@@ -93,7 +93,7 @@
                     </div>
                     <div
                         class="relative min-h-130 sm:min-h-200 lg:min-h-150"
-                        aria-hidden="true"
+                        data-hero-cards
                     >
                         <img
                             class="absolute left-[2%] top-[10%] w-10"
@@ -262,7 +262,7 @@
                             Show all movies
                         </a>
                     </div>
-                    <div class="movie-grid">
+                    <div class="movie-grid" data-now-showing-grid>
                         <!-- 4 x movie-card, one per film: -->
                         <article class="movie-card">
                             <a
@@ -536,90 +536,6 @@
         <script src="./script/config.js" data-baseurl="script/"></script>
         <script>
             boot("pages/home");
-
-            require([
-                "components/movie-card",
-                "lib/schedule",
-                "lib/format",
-            ], function (movieCard, schedule, format) {
-                window.movieCard = movieCard;
-                window.schedule = schedule;
-
-                const fixtureShowtime = {
-                    id: 1003596,
-                    title: "Avengers: Doomsday",
-                    runtime: 152,
-                    rating: "PG-13",
-                    genres: ["Sci-Fi", "Action", "Adventure"],
-                    overview:
-                        "Beloved heroes from three distinct universes face an existential threat.",
-                    poster: "assets/images/avengers-doomsday.jpg",
-                };
-                const cardDefault = movieCard.render(fixtureShowtime);
-
-                const fixtureNoShowtime = {
-                    id: 14,
-                    title: "Dune: Part Three",
-                    runtime: 151,
-                    rating: "PG-13",
-                    genres: ["Sci-Fi", "Drama"],
-                    overview: "Paul Atreides continues his desert campaign.",
-                    poster: "assets/images/dune-part-three.jpg",
-                };
-                const cardNoShowtime = movieCard.render(fixtureNoShowtime);
-
-                const cardHero = movieCard.render(fixtureShowtime, {
-                    variant: "hero",
-                });
-
-                const cardHorizontal = movieCard.render(fixtureShowtime, {
-                    variant: "horizontal",
-                });
-
-                console.log("with showtime:", {
-                    title: cardDefault.find(".movie-card__title").text(),
-                    badges: cardDefault
-                        .find(".movie-card__badges .badge")
-                        .map(function () {
-                            return $(this).text();
-                        })
-                        .get(),
-                    next: cardDefault.find(".movie-card__next").text().trim(),
-                    price: cardDefault.find(".movie-card__price").text().trim(),
-                    buttonHref: cardDefault.find(".btn").attr("href"),
-                });
-
-                console.log("no showtime:", {
-                    title: cardNoShowtime.find(".movie-card__title").text(),
-                    next: cardNoShowtime
-                        .find(".movie-card__next")
-                        .text()
-                        .trim(),
-                    price: cardNoShowtime
-                        .find(".movie-card__price")
-                        .text()
-                        .trim(),
-                    buttonHref: cardNoShowtime.find(".btn").attr("href"),
-                });
-
-                console.log("hero variant", {
-                    hasHeroClass: cardHero.hasClass("movie-card--hero"),
-                    title: cardHero.find(".movie-card__title").text(),
-                    runtime: cardHero.find(".movie-card__meta").text().trim(),
-                    rating: cardHero.find(".badge").text(),
-                });
-
-                console.log("horizontal variant", {
-                    hasHorizontalClass: cardHorizontal.hasClass(
-                        "movie-card--horizontal",
-                    ),
-                    title: cardHorizontal.find(".movie-card__title").text(),
-                    actionText: cardHorizontal
-                        .find(".movie-card__action")
-                        .text()
-                        .trim(),
-                });
-            });
         </script>
     </body>
 </html>
