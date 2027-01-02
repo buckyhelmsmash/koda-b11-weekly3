@@ -6,6 +6,14 @@ define(["axios", "env"], function (axios, envToken) {
 
   let genreCache = null;
 
+  function scriptRoot() {
+    const el = document.querySelector("script[data-baseurl]");
+    return ((el && el.getAttribute("data-baseurl")) || "script/").replace(
+      /script\/?$/,
+      "",
+    );
+  }
+
   function getToken() {
     if (typeof envToken === "string" && envToken.length > 0) return envToken;
     if (typeof TMDB_TOKEN === "string" && TMDB_TOKEN.length > 0) return TMDB_TOKEN;
@@ -87,7 +95,7 @@ define(["axios", "env"], function (axios, envToken) {
   }
 
   function posterUrl(path, size) {
-    if (!path) return FALLBACK_POSTER;
+    if (!path) return scriptRoot() + FALLBACK_POSTER;
     return IMAGE_BASE + "/" + (size || "w500") + path;
   }
 

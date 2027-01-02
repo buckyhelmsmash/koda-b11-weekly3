@@ -17,6 +17,12 @@ window.__css.push(`
         font-body font-semibold text-sm leading-none text-text-soft no-underline hover:text-surface;
 }
 
+@utility genre-pill {
+    @apply inline-flex items-center gap-1.5 min-h-10 px-3.5 rounded-full border border-line-dark
+        bg-surface-alt font-body font-semibold text-sm leading-none text-text cursor-pointer;
+}
+@utility genre-pill--active { @apply bg-bg text-surface border-transparent; }
+
 @utility badge--rating { @apply bg-surface; }
 @utility badge--genre { @apply bg-chip border border-line-strong text-surface; }
 @utility badge--tone-green { @apply bg-success-bg border border-line-dark; }
